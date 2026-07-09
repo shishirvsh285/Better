@@ -1,0 +1,48 @@
+{
+  "aerospace": [
+    {
+      "courseCode": "AE 103",
+      "courseName": "A historical perspective of Aerospace Engineering",
+      "instructors": [
+        "I - Chandra Sekher Yerramalli"
+      ],
+      "slots": [
+        "11B",
+        "11A"
+      ]
+    },
+    {
+      "courseCode": "AE 152",
+      "courseName": "Introduction to Aerospace Engg.",
+      "instructors": [
+        "I - Rajkumar Sureshchandra Pant"
+      ],
+      "slots": [
+        "5B",
+        "5A"
+      ]
+    }
+  ],
+  "biology": [
+    {
+      "courseCode": "BB 101",
+      "courseName": "Biology",
+      "instructors": [
+        "I - - Sandip Laxman Kaledhonkar"
+      ],
+      "slots": [
+        "12A"
+      ]
+    },
+    {
+      "courseCode": "BB 101",
+      "courseName": "Biology",
+      "instructors": [
+        "I - - Sandip Laxman Kaledhonkar"
+      ],
+      "slots": [
+        "12A"
+      ]
+    }
+  ]
+}

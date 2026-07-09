@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Slot Browser</title>
+<style>
+  :root {
+    --ink: #1c1f1a;
+    --paper: #f6f5f0;
+    --line: #cfcabd;
+    --moss: #4a5d3a;
+    --moss-dark: #354228;
+    --rust: #a1522f;
+    --muted: #6f7263;
+    --chip-off: #eae7dd;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Courier New", ui-monospace, Menlo, monospace;
+    line-height: 1.4;
+  }
+
+  header {
+    padding: 28px 20px 18px;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  header h1 {
+    margin: 0 0 4px;
+    font-size: 1.5rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 0;
+  }
+
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+
+  .filters {
+    border-right: 2px solid var(--ink);
+    padding: 20px;
+    align-self: start;
+    position: sticky;
+    top: 0;
+  }
+
+  @media (max-width: 800px) {
+    .filters { border-right: none; border-bottom: 2px solid var(--ink); position: static; }
+  }
+
+  .filter-block { margin-bottom: 22px; }
+
+  .filter-block h2 {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 0 0 8px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .filter-block h2 button {
+    font-family: inherit;
+    font-size: 0.68rem;
+    text-transform: none;
+    letter-spacing: 0;
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    padding: 2px 6px;
+    cursor: pointer;
+    border-radius: 3px;
+  }
+  .filter-block h2 button:hover { border-color: var(--ink); color: var(--ink); }
+
+  .dept-list label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 0;
+    font-size: 0.88rem;
+    cursor: pointer;
+  }
+
+  .dept-list input { accent-color: var(--moss); cursor: pointer; }
+
+  .slot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+    gap: 5px;
+  }
+
+  .slot-chip {
+    font-family: inherit;
+    font-size: 0.72rem;
+    text-align: center;
+    padding: 5px 2px;
+    border: 1px solid var(--line);
+    background: var(--chip-off);
+    color: var(--muted);
+    cursor: pointer;
+    border-radius: 3px;
+    user-select: none;
+  }
+
+  .slot-chip.active {
+    background: var(--moss);
+    border-color: var(--moss-dark);
+    color: #fff;
+    font-weight: bold;
+  }
+
+  input[type="search"] {
+    width: 100%;
+    font-family: inherit;
+    padding: 7px 8px;
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 3px;
+    font-size: 0.85rem;
+  }
+
+  main { padding: 20px; }
+
+  .status {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  th {
+    text-transform: uppercase;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    border-bottom: 2px solid var(--ink);
+  }
+
+  tr:hover td { background: var(--chip-off); }
+
+  .dept-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    color: var(--rust);
+    letter-spacing: 0.05em;
+    margin-bottom: 2px;
+  }
+
+  .slot-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    background: var(--chip-off);
+    border: 1px solid var(--line);
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin: 1px 3px 1px 0;
+  }
+
+  .empty {
+    padding: 40px 10px;
+    text-align: center;
+    color: var(--muted);
+  }
+
+  #loadError {
+    color: var(--rust);
+    padding: 12px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Course Slot Browser</h1>
+  <p>Filter courses by department and timetable slot.</p>
+</header>
+
+<div id="loadError">
+  Could not load <code>merged.json</code>. Make sure it sits next to this HTML file.
+</div>
+
+<div class="layout">
+  <aside class="filters">
+    <div class="filter-block">
+      <h2>Department <button id="deptAll">all / none</button></h2>
+      <input type="search" id="deptSearch" placeholder="search dept...">
+      <div class="dept-list" id="deptList"></div>
+    </div>
+
+    <div class="filter-block">
+      <h2>Slots <button id="slotAll">all / none</button></h2>
+      <div class="slot-grid" id="slotGrid"></div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="status" id="status"></div>
+    <table>
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Instructors</th>
+          <th>Slots</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <div class="empty" id="emptyMsg" style="display:none;">No courses match the current filters.</div>
+  </main>
+</div>
+
+<script>
+const ALL_SLOTS = [
+  "1A","1B","1C","2A","2B","2C","3A","3B","3C","4A","4B",
+  "5A","5B","6A","6B","7A","7B","8A","8B","9A","9B","10A","10B",
+  "11A","11B","12A","12B","12C",
+  "X1","X2","X3","XC","XD","XE",
+  "L1","L2","L3","L4","L5","L6","LX"
+];
+
+let data = {};
+let activeDepts = new Set();
+let activeSlots = new Set(ALL_SLOTS);
+
+function titleCase(s) {
+  return s.replace(/(^|\s)\w/g, c => c.toUpperCase());
+}
+
+async function loadData() {
+  try {
+    const res = await fetch('merged.json');
+    if (!res.ok) throw new Error('fetch failed');
+    data = await res.json();
+  } catch (err) {
+    document.getElementById('loadError').style.display = 'block';
+    data = {};
+  }
+  activeDepts = new Set(Object.keys(data));
+  buildDeptList();
+  buildSlotGrid();
+  render();
+}
+
+function buildDeptList() {
+  const container = document.getElementById('deptList');
+  container.innerHTML = '';
+  Object.keys(data).sort().forEach(dept => {
+    const id = 'dept-' + dept;
+    const label = document.createElement('label');
+    label.dataset.dept = dept;
+    label.innerHTML = `<input type="checkbox" id="${id}" checked> ${titleCase(dept)} <span style="color:var(--muted)">(${data[dept].length})</span>`;
+    label.querySelector('input').addEventListener('change', e => {
+      if (e.target.checked) activeDepts.add(dept);
+      else activeDepts.delete(dept);
+      render();
+    });
+    container.appendChild(label);
+  });
+}
+
+function buildSlotGrid() {
+  const grid = document.getElementById('slotGrid');
+  grid.innerHTML = '';
+  ALL_SLOTS.forEach(slot => {
+    const chip = document.createElement('button');
+    chip.className = 'slot-chip active';
+    chip.textContent = slot;
+    chip.type = 'button';
+    chip.addEventListener('click', () => {
+      if (activeSlots.has(slot)) {
+        activeSlots.delete(slot);
+        chip.classList.remove('active');
+      } else {
+        activeSlots.add(slot);
+        chip.classList.add('active');
+      }
+      render();
+    });
+    grid.appendChild(chip);
+  });
+}
+
+function render() {
+  const tbody = document.getElementById('tableBody');
+  tbody.innerHTML = '';
+  let count = 0;
+
+  Object.keys(data).sort().forEach(dept => {
+    if (!activeDepts.has(dept)) return;
+    data[dept].forEach(course => {
+      const slots = course.slots || [];
+      const hasActiveSlot = slots.some(s => activeSlots.has(s));
+      if (!hasActiveSlot) return;
+
+      count++;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>
+          <span class="dept-tag">${titleCase(dept)}</span><br>
+          <strong>${course.courseCode || ''}</strong><br>
+          ${course.courseName || ''}
+        </td>
+        <td>${(course.instructors || []).join('<br>')}</td>
+        <td>${slots.map(s => `<span class="slot-tag${activeSlots.has(s) ? '' : ''}">${s}</span>`).join('')}</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  });
+
+  document.getElementById('status').textContent = `${count} course${count === 1 ? '' : 's'} shown`;
+  document.getElementById('emptyMsg').style.display = count === 0 ? 'block' : 'none';
+}
+
+document.getElementById('deptSearch').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('#deptList label').forEach(label => {
+    label.style.display = label.dataset.dept.toLowerCase().includes(q) ? 'flex' : 'none';
+  });
+});
+
+document.getElementById('deptAll').addEventListener('click', () => {
+  const allActive = activeDepts.size === Object.keys(data).length;
+  activeDepts = allActive ? new Set() : new Set(Object.keys(data));
+  document.querySelectorAll('#deptList input').forEach(cb => cb.checked = !allActive);
+  render();
+});
+
+document.getElementById('slotAll').addEventListener('click', () => {
+  const allActive = activeSlots.size === ALL_SLOTS.length;
+  activeSlots = allActive ? new Set() : new Set(ALL_SLOTS);
+  document.querySelectorAll('.slot-chip').forEach(chip => chip.classList.toggle('active', !allActive));
+  render();
+});
+
+loadData();
+</script>
+
+</body>
+</html>
