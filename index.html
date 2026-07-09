@@ -48,22 +48,29 @@
     display: grid;
     grid-template-columns: 260px 1fr;
     gap: 0;
+    align-items: start;
+    height: calc(100vh - 84px);
   }
 
   @media (max-width: 800px) {
-    .layout { grid-template-columns: 1fr; }
+    .layout { grid-template-columns: 1fr; height: auto; }
   }
 
   .filters {
     border-right: 2px solid var(--ink);
     padding: 20px;
-    align-self: start;
-    position: sticky;
-    top: 0;
+    height: 100%;
+    overflow-y: auto;
   }
 
   @media (max-width: 800px) {
-    .filters { border-right: none; border-bottom: 2px solid var(--ink); position: static; }
+    .filters { border-right: none; border-bottom: 2px solid var(--ink); height: auto; overflow-y: visible; }
+  }
+
+  main {
+    height: 100%;
+    overflow-y: auto;
+    padding: 20px;
   }
 
   .filter-block { margin-bottom: 22px; }
@@ -140,8 +147,6 @@
     border-radius: 3px;
     font-size: 0.85rem;
   }
-
-  main { padding: 20px; }
 
   .status {
     font-size: 0.8rem;
