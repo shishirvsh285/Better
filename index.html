@@ -6,14 +6,14 @@
 <title>Course Slot Browser</title>
 <style>
   :root {
-    --ink: #1c1f1a;
-    --paper: #f6f5f0;
-    --line: #cfcabd;
-    --moss: #4a5d3a;
-    --moss-dark: #354228;
-    --rust: #a1522f;
-    --muted: #6f7263;
-    --chip-off: #eae7dd;
+    --ink: #e9e7de;
+    --paper: #171814;
+    --line: #3a3c33;
+    --moss: #7ea25e;
+    --moss-dark: #5c7a42;
+    --rust: #d97a52;
+    --muted: #8b8d80;
+    --chip-off: #24261f;
   }
 
   * { box-sizing: border-box; }
@@ -135,7 +135,8 @@
     font-family: inherit;
     padding: 7px 8px;
     border: 1px solid var(--line);
-    background: #fff;
+    background: var(--chip-off);
+    color: var(--ink);
     border-radius: 3px;
     font-size: 0.85rem;
   }
@@ -324,8 +325,8 @@ function render() {
     if (!activeDepts.has(dept)) return;
     data[dept].forEach(course => {
       const slots = course.slots || [];
-      const hasActiveSlot = slots.some(s => activeSlots.has(s));
-      if (!hasActiveSlot) return;
+      const allSlotsActive = slots.length > 0 && slots.every(s => activeSlots.has(s));
+      if (!allSlotsActive) return;
 
       count++;
       const tr = document.createElement('tr');
