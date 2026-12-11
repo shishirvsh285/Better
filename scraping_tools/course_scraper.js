@@ -1,4 +1,15 @@
-dept_tr_list = window.frames[2].document.querySelectorAll('table')[1].querySelectorAll('tbody tr');
+function findAscDoc(test) {
+    const docs = [document];
+    for (let f = 0; f < window.frames.length; f++) {
+        try { docs.push(window.frames[f].document); } catch (e) { /* cross-origin frame */ }
+    }
+    return docs.find(test);
+}
+
+// The ASC page is built from frames, and the course table is not always in frames[2].
+const courseDoc = findAscDoc(d => d.querySelectorAll('table')[1]?.querySelector('tbody tr'));
+if (!courseDoc) throw new Error('Course table not found. Open a department page on ASC first.');
+dept_tr_list = courseDoc.querySelectorAll('table')[1].querySelectorAll('tbody tr');
 
 course_list = [];
 

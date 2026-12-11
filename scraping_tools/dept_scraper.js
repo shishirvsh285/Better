@@ -1,4 +1,15 @@
-data_table = window.frames[2].document.getElementsByClassName('table')[0];
+function findAscDoc(test) {
+    const docs = [document];
+    for (let f = 0; f < window.frames.length; f++) {
+        try { docs.push(window.frames[f].document); } catch (e) { /* cross-origin frame */ }
+    }
+    return docs.find(test);
+}
+
+// The ASC page is built from frames, and the department table is not always in frames[2].
+const deptDoc = findAscDoc(d => d.getElementsByClassName('table')[0]);
+if (!deptDoc) throw new Error('Department table not found. Open the ASC running courses page first.');
+data_table = deptDoc.getElementsByClassName('table')[0];
 
 tr_list = data_table.querySelectorAll('tr');
 
