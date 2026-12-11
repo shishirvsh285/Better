@@ -1,0 +1,32 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "MMM694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MMM694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Karthikeyan  HariharanI - T R S Prasanna",
+    "slot": ""
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "MMM797",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MMM797&view=",
+    "name": "I Stage Project",
+    "course_type": "Project Stage 1",
+    "instructor": "I - Titas DasguptaI - Vijayshankar Dandapani",
+    "slot": ""
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "MMM798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MMM798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "-",
+    "slot": ""
+  }
+]

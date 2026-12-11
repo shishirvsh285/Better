@@ -1,0 +1,72 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "GNR402",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR402&view=",
+    "name": "Introduction to Geographic Information Systems",
+    "course_type": "Theory",
+    "instructor": "I - Surya S Durbha",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "GNR408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR408&view=",
+    "name": "Mini Project",
+    "course_type": "Other Project",
+    "instructor": "I - Avik Bhattacharya",
+    "slot": ""
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "GNR640",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR640&view=",
+    "name": "Geospatial Statistics",
+    "course_type": "Theory",
+    "instructor": "I - Karthikeyan Lanka",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "GNR644",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR644&view=",
+    "name": "Remote Sensing of Surface Water Resources",
+    "course_type": "Theory",
+    "instructor": "I - Karthikeyan Lanka",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "GNR798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Biplab Banerjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "GNR899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNR899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "A - Avik Bhattacharya",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "GNRS02",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=GNRS02&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Biplab Banerjee",
+    "slot": ""
+  }
+]

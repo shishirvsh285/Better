@@ -1,0 +1,232 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "CH 110",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20110&view=",
+    "name": "Interpretative Spectroscopy",
+    "course_type": "Theory",
+    "instructor": "A - Deepti KalsiI - Chandra Mouleeswara Rao Volla",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LT 305Tue-11A-15:30:00-16:55:00-Class Room : LT 305"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "CH 202",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20202&view=",
+    "name": "Transition Metal Chemistry",
+    "course_type": "Theory",
+    "instructor": "A - Venkatakrishnarao DasariI - Gopalan Rajaraman",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "CH 216",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20216&view=",
+    "name": "Thermodynamics and Chemical Kinetics",
+    "course_type": "Theory",
+    "instructor": "I - Amber Jain",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "CH 302",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20302&view=",
+    "name": "Chemistry of Main Group Elements",
+    "course_type": "Theory",
+    "instructor": "A - Murugavel RamaswamyI - Sajal  Sen",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "CH 304",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20304&view=",
+    "name": "Chemistry of Biomolecules",
+    "course_type": "Theory",
+    "instructor": "A - Pradeep Kumar P. I.I - Venkateswarlu Yarlagadda",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "CH 306",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20306&view=",
+    "name": "Group theory and Spectroscopy Techniques",
+    "course_type": "Theory",
+    "instructor": "I - Naresh Patwari Ganpathi",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "26",
+    "type": "timetable",
+    "code": "CH 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20404&view=",
+    "name": "Physical Organic Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Nandita Madhavan",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "CH 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20404&view=",
+    "name": "Physical Organic Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Nandita Madhavan",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "CH 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20406&view=",
+    "name": "Thermal and Photochemical Reactions",
+    "course_type": "Theory",
+    "instructor": "I - Santosh Janardan Gharpure",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "CH 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20406&view=",
+    "name": "Thermal and Photochemical Reactions",
+    "course_type": "Theory",
+    "instructor": "I - Santosh Janardan Gharpure",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "CH 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20408&view=",
+    "name": "Molecular Energetics and Dynamics",
+    "course_type": "Theory",
+    "instructor": "A - Sandip KarI - Nand Kishore",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "CH 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20408&view=",
+    "name": "Molecular Energetics and Dynamics",
+    "course_type": "Theory",
+    "instructor": "A - Sandip KarI - Nand Kishore",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "CH 438",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20438&view=",
+    "name": "Chemistry of Main Group Elements",
+    "course_type": "Theory",
+    "instructor": "A - Sajal  SenI - Murugavel Ramaswamy",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "CH 438",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20438&view=",
+    "name": "Chemistry of Main Group Elements",
+    "course_type": "Theory",
+    "instructor": "A - Sajal  SenI - Murugavel Ramaswamy",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "CH 442",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20442&view=",
+    "name": "Molecular Spectroscopy",
+    "course_type": "Theory",
+    "instructor": "A - Rahul MaitraI - Arindam Chowdhury",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "CH 504",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20504&view=",
+    "name": "Computational Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Raghavan B. Sunoj",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "CH 576",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20576&view=",
+    "name": "Statistical Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Rajarshi Chakrabarti",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "CH 588",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20588&view=",
+    "name": "Organic Synthesis",
+    "course_type": "Theory",
+    "instructor": "A - Rodney Agustinho FernandesI - Krishna Pillai Kaliappan",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "CH 604",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20604&view=",
+    "name": "Introduction to NMR Spectroscopy",
+    "course_type": "Theory",
+    "instructor": "I - Ishita Sengupta",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "CH 801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20801&view=",
+    "name": "Symmetry in Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Achintya Kumar Dutta",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "CH 851",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20851&view=",
+    "name": "Supramolecular Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Chidambar Kulkarni",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "55",
+    "type": "timetable",
+    "code": "CH 852",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20852&view=",
+    "name": "Chemistry of Heterogeneous Catalysis",
+    "course_type": "Theory",
+    "instructor": "A - Sanjog Sunil NagarkarI - Srinivasan Ramakrishnan",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "56",
+    "type": "timetable",
+    "code": "CH 864",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CH%20864&view=",
+    "name": "Biopolymers",
+    "course_type": "Theory",
+    "instructor": "A - Ruchi AnandI - Kamendra Prakash Sharma",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  }
+]

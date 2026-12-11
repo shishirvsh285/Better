@@ -1,0 +1,332 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "ME 104",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20104&view=",
+    "name": "Engineering Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Shrinidhi S. Pandurangi",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LC 001Tue-11A-15:30:00-16:55:00-Class Room : LC 001"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "ME 104",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20104&view=",
+    "name": "Engineering Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Vivek Sangwan",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LC 002Tue-11A-15:30:00-16:55:00-Class Room : LC 002"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "ME 409",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20409&view=",
+    "name": "Intelligent Manufacturing Systems Lab",
+    "course_type": "Lab",
+    "instructor": "I - Deepak MarlaI - Shyamprasad KaragaddeI - Soham MujumdarI - Sushil Kumar MishraI - Vibhor  Pandhare",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "ME 412",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20412&view=",
+    "name": "CFD and HT Lab",
+    "course_type": "Lab",
+    "instructor": "I - Janani Srree Murallidharan",
+    "slot": "L  Fri-7B-11:05:00-12:30:00-Fri-L4-14:00:00-16:55:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "ME 415",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20415&view=",
+    "name": "Computational Fluid Dynamics and Heat Transfer",
+    "course_type": "Theory",
+    "instructor": "I - Sandip Kumar Saha",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "ME 460",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20460&view=",
+    "name": "Solid State Joining",
+    "course_type": "Theory",
+    "instructor": "I - Amber Shrivastava",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "ME 604",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20604&view=",
+    "name": "Robotics",
+    "course_type": "Theory",
+    "instructor": "I - Abhishek Gupta",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "ME6109",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME6109&view=",
+    "name": "Mechanical Measurements",
+    "course_type": "Theory",
+    "instructor": "I - S. V. V. Prabhu",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "ME6114",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME6114&view=",
+    "name": "Joint Biomechanics",
+    "course_type": "Theory",
+    "instructor": "I - Darshan Sunil Shah",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "ME6116",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME6116&view=",
+    "name": "Design of Fiber-Reinforced Composites",
+    "course_type": "Theory",
+    "instructor": "I - Nitesh Prakash Yelve",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "ME6118",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME6118&view=",
+    "name": "Spray Theory and Applications",
+    "course_type": "Theory",
+    "instructor": "I - Abhijeet Kumar",
+    "slot": "10 Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "ME6122",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME6122&view=",
+    "name": "Wearable Robotics",
+    "course_type": "Theory",
+    "instructor": "I - Priyanshu  Agarwal",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "ME 616",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20616&view=",
+    "name": "Fracture Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Krishna Nagasai Jonnalagadda",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "ME 621",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20621&view=",
+    "name": "Mathematical Methods for Mechanics and Dynamics",
+    "course_type": "Theory",
+    "instructor": "I - Tanmay Kishore Bhandakkar",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "ME 643",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20643&view=",
+    "name": "Materials Processing and Simulation Laboratory",
+    "course_type": "Lab",
+    "instructor": "I - Asim TewariI - Deepak MarlaI - Shyamprasad KaragaddeI - Soham MujumdarI - Sushil Kumar MishraI - Vibhor  Pandhare",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "ME 657",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20657&view=",
+    "name": "Thermal and Fluids Engg Laboratory",
+    "course_type": "Lab",
+    "instructor": "A - Rajneesh BhardwajA - S. V. V. PrabhuI - Atul SrivastavaI - Milind Vishwanath Rane",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-Wed-XA-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "ME 664",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20664&view=",
+    "name": "Advanced Finite Element and Boundary Element Methods",
+    "course_type": "Theory",
+    "instructor": "I - Amit Kumar Singh",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "ME 666",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20666&view=",
+    "name": "Design of Heat-Exchange Equipment",
+    "course_type": "Theory",
+    "instructor": "I - S. V. V. Prabhu",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "ME 683",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20683&view=",
+    "name": "Cryogenic Engineering - I",
+    "course_type": "Theory",
+    "instructor": "A - Dipanshu Bansal",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "44",
+    "type": "timetable",
+    "code": "ME 684",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20684&view=",
+    "name": "Airconditioning System Design",
+    "course_type": "Theory",
+    "instructor": "I - Milind Vishwanath Rane",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "ME 699",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20699&view=",
+    "name": "Magnetohydrodynamics and its engineering applications",
+    "course_type": "Theory",
+    "instructor": "I - Avishek Ranjan",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "46",
+    "type": "timetable",
+    "code": "ME 710",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20710&view=",
+    "name": "Vibration Engg.",
+    "course_type": "Theory",
+    "instructor": "I - Hrishikesh Gajanan Danawe",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "ME 724",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20724&view=",
+    "name": "Essentials of Turbulence",
+    "course_type": "Theory",
+    "instructor": "I - Abhilash Chandy",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "48",
+    "type": "timetable",
+    "code": "ME 730",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20730&view=",
+    "name": "Ultra-Precision Machining",
+    "course_type": "Theory",
+    "instructor": "I - Rakesh Ganpat Mote",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "ME 747",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20747&view=",
+    "name": "Interfacial Transport Phenomena",
+    "course_type": "Theory",
+    "instructor": "I - Rajneesh Bhardwaj",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "ME 750",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20750&view=",
+    "name": "Sheet Metal Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Sushil Kumar Mishra",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "51",
+    "type": "timetable",
+    "code": "ME 761",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20761&view=",
+    "name": "Advanced Stereology and Microstructural Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Asim Tewari",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "52",
+    "type": "timetable",
+    "code": "ME 766",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20766&view=",
+    "name": "High Performance Scientific Computing",
+    "course_type": "Theory",
+    "instructor": "I - Shivasubramanian Gopalakrishnan",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "ME 791",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20791&view=",
+    "name": "Acoustic Devices",
+    "course_type": "Theory",
+    "instructor": "I - Sripriya Ramamoorthy",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "ME 793",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20793&view=",
+    "name": "Multiscale Materials Informatics, Discovery and Design",
+    "course_type": "Theory",
+    "instructor": "I - Alankar Alankar",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "60",
+    "type": "timetable",
+    "code": "ME 800",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20800&view=",
+    "name": "Additive Manufacturing: Design, Processes and Inspection",
+    "course_type": "Theory",
+    "instructor": "I - Gurminder Singh",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "ME 802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20802&view=",
+    "name": "Manufacturing Technologies for Electric Mobility",
+    "course_type": "Theory",
+    "instructor": "I - Prashant Prabhakar Date",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "62",
+    "type": "timetable",
+    "code": "ME 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ME%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Atul Sharma",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  }
+]

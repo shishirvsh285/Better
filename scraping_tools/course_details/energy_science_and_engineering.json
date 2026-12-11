@@ -1,0 +1,212 @@
+[
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "EN 224",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20224&view=",
+    "name": "Electrical Networks and Machines Lab",
+    "course_type": "Lab",
+    "instructor": "C - V.S.S. Pavan Kumar Hari",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "4",
+    "type": "timetable",
+    "code": "EN 226",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20226&view=",
+    "name": "Energy Conversion Lab",
+    "course_type": "Lab",
+    "instructor": "I - Sandeep Kumar",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "EN 316",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20316&view=",
+    "name": "Renewable Energy Lab",
+    "course_type": "Lab",
+    "instructor": "I - Manoj Neergat",
+    "slot": "L  Mon-L1-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "EN 318",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20318&view=",
+    "name": "Energy Systems Design Lab",
+    "course_type": "Lab",
+    "instructor": "A - Dayadeep Singh MonderA - V.S.S. Pavan Kumar Hari",
+    "slot": "L  Thu-L3-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "EN 410",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20410&view=",
+    "name": "Energy Management",
+    "course_type": "Theory",
+    "instructor": "I - Seethamraju Srinivas",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "EN 412",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20412&view=",
+    "name": "Thermodynamics and Statistical Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Anish Modi",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "EN 414",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20414&view=",
+    "name": "Methods in Analytical Techniques",
+    "course_type": "Theory",
+    "instructor": "I - Balasubramaniam Ramanathan Kavaipatti",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "EN 418",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20418&view=",
+    "name": "Introduction to Transport Phenomena",
+    "course_type": "Theory",
+    "instructor": "I - Manaswita Bimal Kumar Bose",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "EN 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20594&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Venkatasailanathan Ramadesigan",
+    "slot": ""
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "EN 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20610&view=",
+    "name": "Hydrogen Energy",
+    "course_type": "Theory",
+    "instructor": "I - Pratibha Sharma",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "EN 612",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20612&view=",
+    "name": "Non-conventional Energy Systems Lab.",
+    "course_type": "Lab",
+    "instructor": "I - Shaibal Kanti Krishna Chaitanya Sarkar",
+    "slot": "L  Wed-LX-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "EN 624",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20624&view=",
+    "name": "Conservation of Energy in Buildings",
+    "course_type": "Theory",
+    "instructor": "I - Gurubalan Annadurai",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "EN 639",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20639&view=",
+    "name": "Renewable Energy Integration",
+    "course_type": "Theory",
+    "instructor": "I - Zakir Hussain Rather",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "EN 640",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20640&view=",
+    "name": "Solar Photovoltaic, Fundamentals, Technologies and Applications",
+    "course_type": "Theory",
+    "instructor": "I - Rajesh L. Gupta",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "25",
+    "type": "timetable",
+    "code": "EN 658",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20658&view=",
+    "name": "Electrochemical Energy Storage",
+    "course_type": "Theory",
+    "instructor": "I - Sagar Mitra",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "EN 660",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20660&view=",
+    "name": "Diffraction-based Characterization of Energy Materials",
+    "course_type": "Theory",
+    "instructor": "I - Sankara Sarma Venkata Tatiparti",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "EN 668",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20668&view=",
+    "name": "Fundamentals of Nuclear Power",
+    "course_type": "Theory",
+    "instructor": "I - Suneet Singh",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "EN 692",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20692&view=",
+    "name": "M.Sc.-Ph.D. Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Manoj Neergat",
+    "slot": ""
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "EN 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EN%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Asish Sarangi",
+    "slot": ""
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "ENS801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENS801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Gurubalan Annadurai",
+    "slot": ""
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "ENS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Gurubalan Annadurai",
+    "slot": ""
+  }
+]

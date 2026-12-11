@@ -1,0 +1,22 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "DS 203",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DS%20203&view=",
+    "name": "Programming for Data Science",
+    "course_type": "Theory",
+    "instructor": "I - Debanjan BhowmikI - Sharayu MoharirI - Vikram Manohar Gadre",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "DS 303",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DS%20303&view=",
+    "name": "Introduction to Machine Learning",
+    "course_type": "Theory",
+    "instructor": "I - Pratik Kumar Jawanpuria",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  }
+]

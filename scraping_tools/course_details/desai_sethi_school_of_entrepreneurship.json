@@ -1,0 +1,222 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "ENT101",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT101&view=",
+    "name": "Introduction to Innovation & Entrepreneurship",
+    "course_type": "Theory",
+    "instructor": "I - Anuradha Narasimhan",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Class Room : LH 301Thu-12C-17:05:00-18:00:00-Class Room : LH 301Tue-12B-17:05:00-18:00:00-Class Room : LH 301"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "ENT601",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT601&view=",
+    "name": "Intellectual Property for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Trupti Mishra",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "ENT601",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT601&view=",
+    "name": "Intellectual Property for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Trupti Mishra",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "4",
+    "type": "timetable",
+    "code": "ENT602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT602&view=",
+    "name": "Technology Venture Creation",
+    "course_type": "Theory",
+    "instructor": "I - Ramesh Kuruva",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "ENT602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT602&view=",
+    "name": "Technology Venture Creation",
+    "course_type": "Theory",
+    "instructor": "I - Ramesh Kuruva",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "ENT603",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT603&view=",
+    "name": "Introduction to Entrepreneurship",
+    "course_type": "Theory",
+    "instructor": "I - Devdip Purkayastha",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "ENT603",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT603&view=",
+    "name": "Introduction to Entrepreneurship",
+    "course_type": "Theory",
+    "instructor": "I - Devdip Purkayastha",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "ENT606",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT606&view=",
+    "name": "Developing a Proof of Concept- Basic",
+    "course_type": "Lab",
+    "instructor": "I - Gokul  KrishnanI - Vishal  Gupta",
+    "slot": "L  Wed-L5-09:30:00-12:30:00-"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "ENT606",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT606&view=",
+    "name": "Developing a Proof of Concept- Basic",
+    "course_type": "Lab",
+    "instructor": "I - Gokul  KrishnanI - Vishal  Gupta",
+    "slot": "L  Wed-L5-09:30:00-12:30:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "ENT607",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT607&view=",
+    "name": "Managing Technological Innovation",
+    "course_type": "Theory",
+    "instructor": "I - Vinay Dabholkar",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "ENT607",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT607&view=",
+    "name": "Managing Technological Innovation",
+    "course_type": "Theory",
+    "instructor": "I - Vinay Dabholkar",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "ENT612",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT612&view=",
+    "name": "Field Immersion for Researchers and Entrepreneurs",
+    "course_type": "Lab",
+    "instructor": "I - Sankalp Pratap",
+    "slot": "L  Mon-L1-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "ENT615",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT615&view=",
+    "name": "Strategy and Leadership for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Rajesh GopinathanI - Ramesh Mangaleswaran",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "ENT615",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT615&view=",
+    "name": "Strategy and Leadership for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Rajesh GopinathanI - Ramesh Mangaleswaran",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "ENT618",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT618&view=",
+    "name": "Entrepreneurial Financing and Venture Capital",
+    "course_type": "Theory",
+    "instructor": "I - Umakant Jayaram",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "ENT618",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT618&view=",
+    "name": "Entrepreneurial Financing and Venture Capital",
+    "course_type": "Theory",
+    "instructor": "I - Umakant Jayaram",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "ENT620",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT620&view=",
+    "name": "AI for Business and Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Ramesh Kuruva",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "ENT620",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT620&view=",
+    "name": "AI for Business and Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Ramesh Kuruva",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "ENT622",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT622&view=",
+    "name": "Entrepreneuring by Leveraging University Ecosystems",
+    "course_type": "Lab",
+    "instructor": "I - Poyni  Bhatt",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "ENT622",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT622&view=",
+    "name": "Entrepreneuring by Leveraging University Ecosystems",
+    "course_type": "Lab",
+    "instructor": "I - Poyni  Bhatt",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "ENT625",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT625&view=",
+    "name": "Branding & Digital Marketing for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Anuradha Narasimhan",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "24",
+    "type": "timetable",
+    "code": "ENT625",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ENT625&view=",
+    "name": "Branding & Digital Marketing for Entrepreneurs",
+    "course_type": "Theory",
+    "instructor": "I - Anuradha Narasimhan",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  }
+]

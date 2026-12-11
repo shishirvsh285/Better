@@ -1,0 +1,152 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "IWE711",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE711&view=",
+    "name": "Leadership",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "IWE712",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE712&view=",
+    "name": "Growth, Valuations, and Sustainability",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "IWE714",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE714&view=",
+    "name": "Global Supply Chain Management",
+    "course_type": "Theory",
+    "instructor": "I - Omkar Dattatray Palsule-Desai",
+    "slot": ""
+  },
+  {
+    "serial_no": "4",
+    "type": "timetable",
+    "code": "IWE719",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE719&view=",
+    "name": "Strategic Management of Innovation",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "IWE721",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE721&view=",
+    "name": "Washington D C Residency",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "IWE722",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE722&view=",
+    "name": "Data-Driven Decision Making: Analysis to Action",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "IWE725",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE725&view=",
+    "name": "The Entrepreneurial Mindset",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "IWE726",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE726&view=",
+    "name": "Business Start-up Consulting Project-Experiential Learning",
+    "course_type": "Other Project",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "IWE727",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IWE727&view=",
+    "name": "AI for Business Leaders",
+    "course_type": "Theory",
+    "instructor": "I - Dinesh Sharma",
+    "slot": ""
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "MG 405",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MG%20405&view=",
+    "name": "Project Management",
+    "course_type": "Theory",
+    "instructor": "I - Omkar Dattatray Palsule-Desai",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "MG 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MG%20406&view=",
+    "name": "Operations Management",
+    "course_type": "Theory",
+    "instructor": "I - Rahul Jagannath Patil",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "SOM101",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SOM101&view=",
+    "name": "Introduction to Management",
+    "course_type": "Theory",
+    "instructor": "I - Mayank Pareek",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Class Room : LC 301Wed-5A-08:00:00-09:25:00-Class Room : LC 301"
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "SOM101",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SOM101&view=",
+    "name": "Introduction to Management",
+    "course_type": "Theory",
+    "instructor": "I - Ashish Harinarayan Pandey",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Class Room : LC 301Thu-12C-17:05:00-18:00:00-Class Room : LC 301Tue-12B-17:05:00-18:00:00-Class Room : LC 301"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "SOM401",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SOM401&view=",
+    "name": "Neuro-Operations Management",
+    "course_type": "Lab",
+    "instructor": "I - Niranjan Tulasidas Tarikere",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "SOM405",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SOM405&view=",
+    "name": "Public Speaking and Storytelling for Executives",
+    "course_type": "Theory",
+    "instructor": "I - Varadraj Bhalchandra Bapat",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "TD 390",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20390&view=",
+    "name": "Supervised Learning - Study",
+    "course_type": "Theory",
+    "instructor": "I - Priyadarshani Jayawant Jadhav",
+    "slot": ""
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "TD 490",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20490&view=",
+    "name": "Supervised Learning- Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Priyadarshani Jayawant Jadhav",
+    "slot": ""
+  },
+  {
+    "serial_no": "4",
+    "type": "timetable",
+    "code": "TD 491",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20491&view=",
+    "name": "Supervised Learning - Design",
+    "course_type": "Lab",
+    "instructor": "I - Priyadarshani Jayawant Jadhav",
+    "slot": ""
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "TD 619",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20619&view=",
+    "name": "Energy Policy and Planning",
+    "course_type": "Theory",
+    "instructor": "I - Anand B Rao",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "TD 620",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20620&view=",
+    "name": "Micro, Small and Medium Enterprises in Rural Areas",
+    "course_type": "Theory",
+    "instructor": "I - Vishal R Sardeshpande",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "TD 630",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20630&view=",
+    "name": "Public Policy: Theory and Practice",
+    "course_type": "Theory",
+    "instructor": "A - Satish B AgnihotriI - Subodh Wagle",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "TD 632",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20632&view=",
+    "name": "Sustainable Development Goals and Corporate Social Responsibility",
+    "course_type": "Theory",
+    "instructor": "A - Parmeshwar Digamber UdmaleI - Bakul Rao",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "TD 639",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20639&view=",
+    "name": "Bamboo Construction for Rural Infrastructure",
+    "course_type": "Theory",
+    "instructor": "I - Chaaruchandra Korde",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "TD 643",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20643&view=",
+    "name": "Design of Bamboo Structures",
+    "course_type": "Theory",
+    "instructor": "I - Chaaruchandra Korde",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "TD 656",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20656&view=",
+    "name": "Characterizing Hydro-Meteorological Hazards & Risk",
+    "course_type": "Theory",
+    "instructor": "I - Parmeshwar Digamber Udmale",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "TD 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Pennan Chinnasamy",
+    "slot": ""
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "TD 696",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TD%20696&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Kuru Dindi",
+    "slot": ""
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "TDS801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=TDS801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Pennan Chinnasamy",
+    "slot": ""
+  }
+]

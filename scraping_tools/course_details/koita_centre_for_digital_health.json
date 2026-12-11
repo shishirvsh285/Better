@@ -1,0 +1,152 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "DH 304",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20304&view=",
+    "name": "Economics of Health Care",
+    "course_type": "Theory",
+    "instructor": "I - Souvik Banerjee",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "DH 304",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20304&view=",
+    "name": "Economics of Health Care",
+    "course_type": "Theory",
+    "instructor": "I - Souvik Banerjee",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "DH 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20594&view=",
+    "name": "Dual Degree Project 2",
+    "course_type": "Project Stage 2",
+    "instructor": "-",
+    "slot": ""
+  },
+  {
+    "serial_no": "4",
+    "type": "timetable",
+    "code": "DH 602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20602&view=",
+    "name": "Machine Learning and Statistical Methods in Healthcare",
+    "course_type": "Theory",
+    "instructor": "I - Kshitij  Jadhav",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "DH 602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20602&view=",
+    "name": "Machine Learning and Statistical Methods in Healthcare",
+    "course_type": "Theory",
+    "instructor": "I - Kshitij  Jadhav",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "DH 604",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20604&view=",
+    "name": "R & D Project-I",
+    "course_type": "Other Project",
+    "instructor": "I - Kshitij  Jadhav",
+    "slot": ""
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "DH 604",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20604&view=",
+    "name": "R & D Project-I",
+    "course_type": "Other Project",
+    "instructor": "I - Kshitij  Jadhav",
+    "slot": ""
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "DH 606",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20606&view=",
+    "name": "Applied Healthcare Signal Analytics",
+    "course_type": "Theory",
+    "instructor": "I - Nirmal Suresh Punjabi",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "DH 606",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20606&view=",
+    "name": "Applied Healthcare Signal Analytics",
+    "course_type": "Theory",
+    "instructor": "I - Nirmal Suresh Punjabi",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "DH 608",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20608&view=",
+    "name": "Bayesian Reasoning for Health Data",
+    "course_type": "Theory",
+    "instructor": "I - Raghav  TandonI - Saket Choudhary",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "DH 608",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20608&view=",
+    "name": "Bayesian Reasoning for Health Data",
+    "course_type": "Theory",
+    "instructor": "I - Raghav  TandonI - Saket Choudhary",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "DH 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20610&view=",
+    "name": "Human Genetics and Genetic Data Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Sini  Nagpal",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "DH 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DH%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Mohit  Singhala",
+    "slot": ""
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "DHS801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DHS801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Mohit  Singhala",
+    "slot": ""
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "DHS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DHS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Mohit  Singhala",
+    "slot": ""
+  }
+]

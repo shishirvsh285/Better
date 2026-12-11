@@ -1,0 +1,142 @@
+[
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "BB 427",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20427&view=",
+    "name": "Introduction to Neural Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Nivethida Thirugnanasambandam",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "BB 543",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20543&view=",
+    "name": "iLab-I: Bioinformatics and Programming for Biologists",
+    "course_type": "Lab",
+    "instructor": "A - Deepak Kumar AgrawalI - Shamik Rabindranath Sen",
+    "slot": ""
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "BB 544",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20544&view=",
+    "name": "iLab-II: Integrated Biochemistry, Microbiology, Genetic Engineering and Biophysics Laboratory",
+    "course_type": "Lab",
+    "instructor": "A - Sushil KumarA - Swapnil Rohidas ShindeA - Swati Arvind PatankarI - Rajesh Patkar",
+    "slot": ""
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "BB 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20610&view=",
+    "name": "Biomedical Microsystems",
+    "course_type": "Theory",
+    "instructor": "I - Rohit Srivastava",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "BB 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20610&view=",
+    "name": "Biomedical Microsystems",
+    "course_type": "Theory",
+    "instructor": "I - Rohit Srivastava",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "BB 625",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20625&view=",
+    "name": "Motor Control in Health and Disease",
+    "course_type": "Theory",
+    "instructor": "I - Neeta Kanekar",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "BB 625",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20625&view=",
+    "name": "Motor Control in Health and Disease",
+    "course_type": "Theory",
+    "instructor": "I - Neeta Kanekar",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "26",
+    "type": "timetable",
+    "code": "BB 655",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20655&view=",
+    "name": "Introduction to Biomedical Optics",
+    "course_type": "Theory",
+    "instructor": "I - Hari M. Varma",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "BB 655",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20655&view=",
+    "name": "Introduction to Biomedical Optics",
+    "course_type": "Theory",
+    "instructor": "I - Hari M. Varma",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "BB 670",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20670&view=",
+    "name": "Introduction to Biomedical Ultrasound",
+    "course_type": "Theory",
+    "instructor": "I - Sandeep Kumar Kalva",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "BB 674",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20674&view=",
+    "name": "Biomedical Image Processing",
+    "course_type": "Theory",
+    "instructor": "I - Tuhin  Roy",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "BB 674",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20674&view=",
+    "name": "Biomedical Image Processing",
+    "course_type": "Theory",
+    "instructor": "I - Tuhin  Roy",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "BB 701",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20701&view=",
+    "name": "Research Proposal",
+    "course_type": "Seminar",
+    "instructor": "I - Swapnil Rohidas Shinde",
+    "slot": ""
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "BB 705",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=BB%20705&view=",
+    "name": "Fundamental Concepts in Developmental Biology",
+    "course_type": "Theory",
+    "instructor": "I - Sreelaja Nair",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  }
+]

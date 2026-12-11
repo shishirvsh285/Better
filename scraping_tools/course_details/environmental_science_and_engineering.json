@@ -1,0 +1,252 @@
+[
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "ES 204",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20204&view=",
+    "name": "Environmental Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Harish Chandra PhuleriaI - Sharada  Navada",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LT 304Tue-11A-15:30:00-16:55:00-Class Room : LT 304"
+  },
+  {
+    "serial_no": "3",
+    "type": "timetable",
+    "code": "ES 204",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20204&view=",
+    "name": "Environmental Chemistry",
+    "course_type": "Theory",
+    "instructor": "I - Tabish Nawaz",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LT 304Tue-11A-15:30:00-16:55:00-Class Room : LT 304"
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "ES 250",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20250&view=",
+    "name": "Environmental Studies : Science and Engineering",
+    "course_type": "Non-credit",
+    "instructor": "I - Harish Chandra PhuleriaI - Swatantra Pratap Singh",
+    "slot": ""
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "ES 306",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20306&view=",
+    "name": "Environment Systems Modeling",
+    "course_type": "Theory",
+    "instructor": "I - Amritanshu ShriwastavI - Srinidhi BalasubramanianI - Subhankar Karmakar",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "ES 458",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20458&view=",
+    "name": "Environmental Change and Sustainable Development",
+    "course_type": "Theory",
+    "instructor": "C - Pradip Pandurang KalbarI - Shankar  Murthy",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "ES 491",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20491&view=",
+    "name": "B.Tech. Project I (BТР І)",
+    "course_type": "Other Project",
+    "instructor": "C - Anil Kumar DikshitC - Srinidhi Balasubramanian",
+    "slot": ""
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "ES 492",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20492&view=",
+    "name": "B.Tech. Project II (ВТР II)",
+    "course_type": "Other Project",
+    "instructor": "C - Anil Kumar DikshitC - Srinidhi Balasubramanian",
+    "slot": ""
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "ES 493",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20493&view=",
+    "name": "MSc-PhD Project I",
+    "course_type": "Other Project",
+    "instructor": "C - Abhishek ChakrabortyC - Swatantra Pratap Singh",
+    "slot": ""
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "ES 495",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20495&view=",
+    "name": "MSc-PhD Project III",
+    "course_type": "Other Project",
+    "instructor": "C - Abhishek ChakrabortyC - Swatantra Pratap Singh",
+    "slot": ""
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "ES 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20594&view=",
+    "name": "Dual Degree Project Stage  II",
+    "course_type": "Project Stage 2",
+    "instructor": "C - Harish Chandra PhuleriaC - Tabish Nawaz",
+    "slot": ""
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "ES 600",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20600&view=",
+    "name": "Environmental Science and Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Abhishek ChakrabortyI - Tabish Nawaz",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "ES 602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20602&view=",
+    "name": "Aerosol Measurements: Principles, Techniques and Data Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Abhishek ChakrabortyI - Manoranjan Sahu",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "ES 642",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20642&view=",
+    "name": "Industrial Wastewater Management and Reuse",
+    "course_type": "Theory",
+    "instructor": "I - Anurag GargI - Renuka Verma",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "ES 654",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20654&view=",
+    "name": "Groundwater Flow & Contaminant Transport through Porous Media",
+    "course_type": "Theory",
+    "instructor": "I - Venkata Sai Vamsi Botlaguduru",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "ES 656",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20656&view=",
+    "name": "Bioremediation - Principles and Applications",
+    "course_type": "Theory",
+    "instructor": "I - Indrajit Chakraborty",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "ES 664",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20664&view=",
+    "name": "Environmental Systems Modelling",
+    "course_type": "Theory",
+    "instructor": "I - Amritanshu ShriwastavI - Srinidhi BalasubramanianI - Subhankar Karmakar",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "ES 666",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20666&view=",
+    "name": "Biological Treatment Technologies",
+    "course_type": "Theory",
+    "instructor": "I - Amritanshu ShriwastavI - Suparna Mukherji",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "25",
+    "type": "timetable",
+    "code": "ES 670",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20670&view=",
+    "name": "Environmental Statistics",
+    "course_type": "Theory",
+    "instructor": "I - Manoranjan SahuI - Sharada  Navada",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "26",
+    "type": "timetable",
+    "code": "ES 672",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20672&view=",
+    "name": "Air Pollution Control Technologies",
+    "course_type": "Theory",
+    "instructor": "I - Abhishek ChakrabortyI - Tabish Nawaz",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "ES 674",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20674&view=",
+    "name": "Aerosol Science and Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Virendra Sethi",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "ES 682",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20682&view=",
+    "name": "Numerical Methods for Environmental Systems",
+    "course_type": "Theory",
+    "instructor": "I - Amritanshu Shriwastav",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "ES 692",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20692&view=",
+    "name": "R & D Project II",
+    "course_type": "Other Project",
+    "instructor": "C - Renuka VermaC - Subhankar Karmakar",
+    "slot": ""
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "ES 702",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20702&view=",
+    "name": "Circular Economy and Sustainability",
+    "course_type": "Theory",
+    "instructor": "I - Munish Kumar ChandelI - Pradip Pandurang KalbarI - Shankar  Murthy",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "ES 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ES%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "C - Amritanshu ShriwastavC - Suparna Mukherji",
+    "slot": ""
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "ESS801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=ESS801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "C - Swatantra Pratap SinghC - Venkata Sai Vamsi Botlaguduru",
+    "slot": ""
+  }
+]

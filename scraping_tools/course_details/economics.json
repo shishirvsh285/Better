@@ -1,0 +1,22 @@
+[
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "EC 604",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EC%20604&view=",
+    "name": "Growth Theory",
+    "course_type": "Theory",
+    "instructor": "I - Pintu Parui",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "EC 605",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EC%20605&view=",
+    "name": "Experimental Economics",
+    "course_type": "Theory",
+    "instructor": "I - Subrato Banerjee",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  }
+]

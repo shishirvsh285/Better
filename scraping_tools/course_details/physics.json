@@ -1,0 +1,512 @@
+[
+  {
+    "serial_no": "26",
+    "type": "tutorial",
+    "code": "PH 111",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20111&view=",
+    "name": "Introduction to classical Physics",
+    "course_type": "Theory",
+    "instructor": "I -  - Sumiran  Pujari",
+    "slot": "XWed-X3-16:00:00-16:55:00-Class Room : LT 202"
+  },
+  {
+    "serial_no": "27",
+    "type": "tutorial",
+    "code": "PH 111",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20111&view=",
+    "name": "Introduction to classical Physics",
+    "course_type": "Theory",
+    "instructor": "I -  - Sumiran  Pujari",
+    "slot": "XWed-X3-16:00:00-16:55:00-Class Room : LT 201"
+  },
+  {
+    "serial_no": "28",
+    "type": "tutorial",
+    "code": "PH 111",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20111&view=",
+    "name": "Introduction to classical Physics",
+    "course_type": "Theory",
+    "instructor": "I -  - Sumiran  Pujari",
+    "slot": "XWed-X3-16:00:00-16:55:00-Class Room : LT 203"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "PH 111",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20111&view=",
+    "name": "Introduction to classical Physics",
+    "course_type": "Theory",
+    "instructor": "I - Sumiran Pujari",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Class Room : LH 102Tue-10A-14:00:00-15:25:00-Class Room : LH 102"
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "PH 216",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20216&view=",
+    "name": "Statistical Physics",
+    "course_type": "Theory",
+    "instructor": "I - Mithun Kumar Mitra",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "39",
+    "type": "tutorial",
+    "code": "PH 222",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20222&view=",
+    "name": "Digital Electronics and Microprocessors",
+    "course_type": "Theory",
+    "instructor": "I - Varun Bhalerao",
+    "slot": "12Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "PH 222",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20222&view=",
+    "name": "Digital Electronics and Microprocessors",
+    "course_type": "Theory",
+    "instructor": "I - Varun Bhalerao",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "PH 225",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20225&view=",
+    "name": "Quantum Mechanics I",
+    "course_type": "Theory",
+    "instructor": "I - Asmita Mukherjee",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "42",
+    "type": "timetable",
+    "code": "PH 232",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20232&view=",
+    "name": "Physics Laboratory I (General Physics Lab)",
+    "course_type": "Lab",
+    "instructor": "I - Pradeep Subashchandra Sarin",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "PH 252",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20252&view=",
+    "name": "Introduction to Quantum Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Siddhartha Santra",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "44",
+    "type": "timetable",
+    "code": "PH 303",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20303&view=",
+    "name": "Supervised Learning",
+    "course_type": "Seminar",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "45",
+    "type": "tutorial",
+    "code": "PH 312",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20312&view=",
+    "name": "Electromagnetic Theory",
+    "course_type": "Theory",
+    "instructor": "I - Kantimay Das Gupta",
+    "slot": "XFri-XB-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "46",
+    "type": "timetable",
+    "code": "PH 312",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20312&view=",
+    "name": "Electromagnetic Theory",
+    "course_type": "Theory",
+    "instructor": "I - Kantimay Das Gupta",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "PH 314",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20314&view=",
+    "name": "Molecular Spectroscopy and Optical Physics",
+    "course_type": "Theory",
+    "instructor": "I - Gopal DixitI - Subhaskar Mandal",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "48",
+    "type": "tutorial",
+    "code": "PH 314",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20314&view=",
+    "name": "Molecular Spectroscopy and Optical Physics",
+    "course_type": "Theory",
+    "instructor": "I - Gopal DixitI - Subhaskar Mandal",
+    "slot": "2Thu-2C-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "PH 352",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20352&view=",
+    "name": "Introduction to Condensed Matter Physics",
+    "course_type": "Theory",
+    "instructor": "I - Mohammed Shabbir Aslam",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "PH 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20408&view=",
+    "name": "Mathematical Physics II",
+    "course_type": "Theory",
+    "instructor": "I - Pichai Ramadevi",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "51",
+    "type": "tutorial",
+    "code": "PH 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20408&view=",
+    "name": "Mathematical Physics II",
+    "course_type": "Theory",
+    "instructor": "I - Pichai Ramadevi",
+    "slot": "XWed-X2-15:00:00-15:55:00-"
+  },
+  {
+    "serial_no": "52",
+    "type": "timetable",
+    "code": "PH 410",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20410&view=",
+    "name": "Statistical Physics",
+    "course_type": "Theory",
+    "instructor": "I - Dibyendu Das",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "53",
+    "type": "timetable",
+    "code": "PH 418",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20418&view=",
+    "name": "Introduction to Condensed Matter Physics",
+    "course_type": "Theory",
+    "instructor": "I - Prashant Kumar",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "PH 422",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20422&view=",
+    "name": "Quantum Mechanics II",
+    "course_type": "Theory",
+    "instructor": "I - Sadhana Dash",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "55",
+    "type": "timetable",
+    "code": "PH 424",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20424&view=",
+    "name": "Electromagnetic Theory I",
+    "course_type": "Theory",
+    "instructor": "I - Alok Shukla",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "56",
+    "type": "timetable",
+    "code": "PH 441",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20441&view=",
+    "name": "Physics Lab (General Physics)",
+    "course_type": "Lab",
+    "instructor": "I - Pradeep Subashchandra Sarin",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "PH 447",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20447&view=",
+    "name": "Physics Lab (Optics and Spectroscopy)",
+    "course_type": "Lab",
+    "instructor": "I - Anshuman Kumar",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "PH 500",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20500&view=",
+    "name": "Thin Film Physics & Technology",
+    "course_type": "Theory",
+    "instructor": "I - Pramod Kumar",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "59",
+    "type": "timetable",
+    "code": "PH 510",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20510&view=",
+    "name": "Electromagnetic Theory II",
+    "course_type": "Theory",
+    "instructor": "I - Basanta Kumar Nandi",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "60",
+    "type": "timetable",
+    "code": "PH 527",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20527&view=",
+    "name": "Physics Lab (Solid State and Nuclear Physics)",
+    "course_type": "Lab",
+    "instructor": "I - Pragya DasI - Pramod Kumar",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "PH 530",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20530&view=",
+    "name": "Light Matter Interaction",
+    "course_type": "Theory",
+    "instructor": "I - Anshuman Kumar",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "62",
+    "type": "timetable",
+    "code": "PH 540",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20540&view=",
+    "name": "Elementary Particle Physics",
+    "course_type": "Theory",
+    "instructor": "I - Manibrata Sen",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "63",
+    "type": "timetable",
+    "code": "PH 544",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20544&view=",
+    "name": "General Theory of Relativity",
+    "course_type": "Theory",
+    "instructor": "I - Archana Arun Pai",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "64",
+    "type": "timetable",
+    "code": "PH 550",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20550&view=",
+    "name": "Soft Matter Physics",
+    "course_type": "Theory",
+    "instructor": "I - Anirban Sain",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "65",
+    "type": "timetable",
+    "code": "PH 562",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20562&view=",
+    "name": "Continuum Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Raghunath Chelakkot",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "66",
+    "type": "timetable",
+    "code": "PH 564",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20564&view=",
+    "name": "Methods in Experimental Nuclear and Particle Physics",
+    "course_type": "Theory",
+    "instructor": "I - Debojit  Sarkar",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "67",
+    "type": "tutorial",
+    "code": "PH 566",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20566&view=",
+    "name": "Advanced Simulation Techniques in Physics",
+    "course_type": "Theory",
+    "instructor": "I - Aftab Alam",
+    "slot": "XWed-XA-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "68",
+    "type": "timetable",
+    "code": "PH 566",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20566&view=",
+    "name": "Advanced Simulation Techniques in Physics",
+    "course_type": "Theory",
+    "instructor": "I - Aftab Alam",
+    "slot": "L  Wed-LX-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "69",
+    "type": "timetable",
+    "code": "PH 572",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20572&view=",
+    "name": "Special Topics in Elementary Particle Physics",
+    "course_type": "Theory",
+    "instructor": "I -",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "70",
+    "type": "timetable",
+    "code": "PH 574",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20574&view=",
+    "name": "Physics of Semiconductor Devices",
+    "course_type": "Theory",
+    "instructor": "I - Uditendu Mukhopadhyay",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "71",
+    "type": "timetable",
+    "code": "PH 576",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20576&view=",
+    "name": "Nanoscale Quantum Transport",
+    "course_type": "Theory",
+    "instructor": "I - Suddhasatta Bibhuti Mahapatra",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "72",
+    "type": "timetable",
+    "code": "PH 578",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20578&view=",
+    "name": "Nanodevices and Applications",
+    "course_type": "Theory",
+    "instructor": "I - Maniraj Mahalingam",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "73",
+    "type": "timetable",
+    "code": "PH 580",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20580&view=",
+    "name": "Magnetism and Superconductivity",
+    "course_type": "Theory",
+    "instructor": "I - Senthilkumar Manickam",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "74",
+    "type": "timetable",
+    "code": "PH 582",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20582&view=",
+    "name": "Geometry and Topology in Quantum Matter",
+    "course_type": "Theory",
+    "instructor": "I - Sayantika Bhowal",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "75",
+    "type": "timetable",
+    "code": "PH 587",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20587&view=",
+    "name": "B.Tech Project I",
+    "course_type": "Other Project",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "76",
+    "type": "timetable",
+    "code": "PH 588",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20588&view=",
+    "name": "B.Tech. Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "77",
+    "type": "timetable",
+    "code": "PH 589",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20589&view=",
+    "name": "Bachelor�s Thesis Project � III (BTP III)",
+    "course_type": "Other Project",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "78",
+    "type": "timetable",
+    "code": "PH 592",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20592&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "79",
+    "type": "timetable",
+    "code": "PH 596",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20596&view=",
+    "name": "M.Sc. project stage 2",
+    "course_type": "Other Project",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  },
+  {
+    "serial_no": "80",
+    "type": "timetable",
+    "code": "PH 601",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20601&view=",
+    "name": "Advanced Quantum Information and Computation",
+    "course_type": "Theory",
+    "instructor": "I - Sai Vinjanampathy",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "81",
+    "type": "timetable",
+    "code": "PH 804",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20804&view=",
+    "name": "Laboratory Techniques",
+    "course_type": "Lab",
+    "instructor": "I - Subhabrata Dhar",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "82",
+    "type": "timetable",
+    "code": "PH 819",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20819&view=",
+    "name": "Advanced Astrophysics",
+    "course_type": "Theory",
+    "instructor": "I - Rahul Kashyap",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "83",
+    "type": "timetable",
+    "code": "PH 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PH%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Parinda Rahul Vasa",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "84",
+    "type": "timetable",
+    "code": "PHS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=PHS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Sayantika BhowalI - Subhaskar Mandal",
+    "slot": ""
+  }
+]

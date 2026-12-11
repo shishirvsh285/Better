@@ -1,0 +1,142 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "IE 102",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20102&view=",
+    "name": "Probability and Statistics",
+    "course_type": "Theory",
+    "instructor": "A - Vinay Kumar  Bindiganavile RamadasI - Nandyala Hemachandra",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Class Room : LT 306Wed-7A-11:05:00-12:30:00-Class Room : LT 306"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "IE 306",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20306&view=",
+    "name": "Supervised Learning Project",
+    "course_type": "Other Project",
+    "instructor": "A - Narayan RangarajI - Avinash Bhardwaj",
+    "slot": ""
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "IE 616",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20616&view=",
+    "name": "Decision Analysis and Game Theory",
+    "course_type": "Theory",
+    "instructor": "I - voleti Veeraruna Kavitha",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "IE 619",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20619&view=",
+    "name": "Combinatorial Game Theory",
+    "course_type": "Theory",
+    "instructor": "I - Urban Larsson",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "IE 620",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20620&view=",
+    "name": "Reinforcement Learning Algorithms",
+    "course_type": "Theory",
+    "instructor": "I - Nandyala Hemachandra",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "IE 623",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20623&view=",
+    "name": "AI in Cyber Security",
+    "course_type": "Theory",
+    "instructor": "I - Manjesh Kumar Hanawal",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "IE 626",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20626&view=",
+    "name": "Smart Logistics Systems",
+    "course_type": "Theory",
+    "instructor": "I - Jayendran Venkateswaran",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "IE 663",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20663&view=",
+    "name": "Advanced Topics in Deep Learning",
+    "course_type": "Theory",
+    "instructor": "I - Balamurugan Palaniappan",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "IE 688",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20688&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Balamurugan Palaniappan",
+    "slot": ""
+  },
+  {
+    "serial_no": "24",
+    "type": "timetable",
+    "code": "IE 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Saurabh Jain",
+    "slot": ""
+  },
+  {
+    "serial_no": "25",
+    "type": "timetable",
+    "code": "IE 705",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20705&view=",
+    "name": "Quantitative Methods in Project Management",
+    "course_type": "Theory",
+    "instructor": "I - Priyank Sinha",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "IE 724",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20724&view=",
+    "name": "Digital Twin Modeling and Analytics",
+    "course_type": "Theory",
+    "instructor": "I - Saurabh Jain",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "IE 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Priyank Sinha",
+    "slot": ""
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "IE 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=IE%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Urban Larsson",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  }
+]

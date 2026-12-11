@@ -1,0 +1,582 @@
+[
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "MA 114",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20114&view=",
+    "name": "An Introduction to Mathematical Concepts",
+    "course_type": "Theory",
+    "instructor": "I - Ananthnarayan Hariharan",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LT 306Tue-11A-15:30:00-16:55:00-Class Room : LT 306"
+  },
+  {
+    "serial_no": "42",
+    "type": "tutorial",
+    "code": "MA 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20406&view=",
+    "name": "General Topology",
+    "course_type": "Theory",
+    "instructor": "I - Rekha Santhanam",
+    "slot": "XWed-X1-14:00:00-14:55:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "MA 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20406&view=",
+    "name": "General Topology",
+    "course_type": "Theory",
+    "instructor": "I - Rekha Santhanam",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Room No. 114Tue-4A-08:00:00-09:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "44",
+    "type": "tutorial",
+    "code": "MA 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20406&view=",
+    "name": "General Topology",
+    "course_type": "Theory",
+    "instructor": "I - Preeti Raman",
+    "slot": "XWed-XA-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "MA 406",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20406&view=",
+    "name": "General Topology",
+    "course_type": "Theory",
+    "instructor": "I - Preeti Raman",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No.105Wed-5A-08:00:00-09:25:00-Room No.105"
+  },
+  {
+    "serial_no": "46",
+    "type": "tutorial",
+    "code": "MA 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20408&view=",
+    "name": "Measure Theory",
+    "course_type": "Theory",
+    "instructor": "I - Santanu Dey",
+    "slot": "12Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "MA 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20408&view=",
+    "name": "Measure Theory",
+    "course_type": "Theory",
+    "instructor": "I - Santanu Dey",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No. 114Thu-1C-09:30:00-10:25:00-Room No. 114Tue-1B-09:30:00-10:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "48",
+    "type": "timetable",
+    "code": "MA 410",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20410&view=",
+    "name": "Multivariable Calculus",
+    "course_type": "Theory",
+    "instructor": "I - Shripad Manoharrao Garge",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Room No. 114Thu-3C-11:35:00-12:30:00-Room No. 114Tue-3B-11:35:00-12:30:00-Room No. 114"
+  },
+  {
+    "serial_no": "49",
+    "type": "tutorial",
+    "code": "MA 412",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20412&view=",
+    "name": "Complex Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Keshav Aggarwal",
+    "slot": "XWed-X2-15:00:00-15:55:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "MA 412",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20412&view=",
+    "name": "Complex Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Keshav Aggarwal",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No. 114Tue-11A-15:30:00-16:55:00-Room No. 114"
+  },
+  {
+    "serial_no": "51",
+    "type": "timetable",
+    "code": "MA 414",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20414&view=",
+    "name": "Algebra I",
+    "course_type": "Theory",
+    "instructor": "I - Sudhir Ramakant Ghorpade",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Room No. 114Thu-2C-10:35:00-11:30:00-Room No. 114Tue-2B-10:35:00-11:30:00-Room No. 114"
+  },
+  {
+    "serial_no": "52",
+    "type": "tutorial",
+    "code": "MA 414",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20414&view=",
+    "name": "Algebra I",
+    "course_type": "Theory",
+    "instructor": "I - Sudhir Ramakant Ghorpade",
+    "slot": "12Mon-12A-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "53",
+    "type": "timetable",
+    "code": "MA 504",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20504&view=",
+    "name": "Operators on Hilbert Spaces",
+    "course_type": "Theory",
+    "instructor": "I - Sutanu Roy",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Room No.105Thu-8B-14:00:00-15:25:00-Room No.105"
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "MA 510",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20510&view=",
+    "name": "Introduction to Algebraic Geometry",
+    "course_type": "Theory",
+    "instructor": "I - Ronnie Mani Sebastain",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 216Thu-9B-15:30:00-16:55:00-Room No. 216"
+  },
+  {
+    "serial_no": "55",
+    "type": "timetable",
+    "code": "MA5106",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5106&view=",
+    "name": "Introduction to Fourier Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Mallesham Kummari",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No. 114Tue-10A-14:00:00-15:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "56",
+    "type": "timetable",
+    "code": "MA5106",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5106&view=",
+    "name": "Introduction to Fourier Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Prachi Mahajan",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No. 113Wed-5A-08:00:00-09:25:00-Room No. 113"
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "MA5108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5108&view=",
+    "name": "Lie Groups & Lie Algebras",
+    "course_type": "Theory",
+    "instructor": "I - Sandip Singh",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No.105Tue-11A-15:30:00-16:55:00-Room No.105"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "MA5110",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5110&view=",
+    "name": "Non-commutative Algebra",
+    "course_type": "Theory",
+    "instructor": "I - Manoj Kumar Keshari",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Room No. 114Wed-7A-11:05:00-12:30:00-Room No. 114"
+  },
+  {
+    "serial_no": "59",
+    "type": "timetable",
+    "code": "MA5114",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5114&view=",
+    "name": "Supervised Learning Project",
+    "course_type": "Other Project",
+    "instructor": "I - Anusha Mangala Krishnan",
+    "slot": ""
+  },
+  {
+    "serial_no": "60",
+    "type": "timetable",
+    "code": "MA5118",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA5118&view=",
+    "name": "Category Theory 2",
+    "course_type": "Theory",
+    "instructor": "I - Swapneel Arvind Mahajan",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No. 113Tue-10A-14:00:00-15:25:00-Room No. 113"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "MA 526",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20526&view=",
+    "name": "Commutative Algebra",
+    "course_type": "Theory",
+    "instructor": "I - Tony Puthenpurakal Joseph",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "62",
+    "type": "timetable",
+    "code": "MA 532",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20532&view=",
+    "name": "Analytic Number Theory",
+    "course_type": "Theory",
+    "instructor": "I - Sumit  Kumar",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 114Wed-6A-09:30:00-10:55:00-Room No. 114"
+  },
+  {
+    "serial_no": "63",
+    "type": "timetable",
+    "code": "MA 534",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20534&view=",
+    "name": "Modern Theory of PDE",
+    "course_type": "Theory",
+    "instructor": "I - Sanjoy Pusti",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 114Thu-9B-15:30:00-16:55:00-Room No. 114"
+  },
+  {
+    "serial_no": "64",
+    "type": "timetable",
+    "code": "MA 556",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20556&view=",
+    "name": "Differential Geometry",
+    "course_type": "Theory",
+    "instructor": "I - Anusha Mangala Krishnan",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Room No.105Thu-3C-11:35:00-12:30:00-Room No.105Tue-3B-11:35:00-12:30:00-Room No.105"
+  },
+  {
+    "serial_no": "65",
+    "type": "timetable",
+    "code": "MA 562",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20562&view=",
+    "name": "Mathematical Theory of Finite Elements",
+    "course_type": "Theory",
+    "instructor": "I - Neela Nataraj",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 113Wed-6A-09:30:00-10:55:00-Room No. 113"
+  },
+  {
+    "serial_no": "66",
+    "type": "timetable",
+    "code": "MA 598",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20598&view=",
+    "name": "Optional Project  II",
+    "course_type": "Other Project",
+    "instructor": "I - Anusha Mangala Krishnan",
+    "slot": ""
+  },
+  {
+    "serial_no": "67",
+    "type": "timetable",
+    "code": "MA 812",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20812&view=",
+    "name": "Algebra II",
+    "course_type": "Theory",
+    "instructor": "I - Dipendra Prasad",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No. 113Tue-11A-15:30:00-16:55:00-Room No. 113"
+  },
+  {
+    "serial_no": "68",
+    "type": "timetable",
+    "code": "MA 814",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20814&view=",
+    "name": "Complex Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Gopala Krishna Srinivasan",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Room No.105Tue-4A-08:00:00-09:25:00-Room No.105"
+  },
+  {
+    "serial_no": "69",
+    "type": "timetable",
+    "code": "MA 816",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20816&view=",
+    "name": "Algebraic Topology",
+    "course_type": "Theory",
+    "instructor": "I - Sudarshan Rajendra Gurjar",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Room No.105Wed-7A-11:05:00-12:30:00-Room No.105"
+  },
+  {
+    "serial_no": "70",
+    "type": "timetable",
+    "code": "MA 818",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20818&view=",
+    "name": "Partial Differential Equations II",
+    "course_type": "Theory",
+    "instructor": "I - Debanjana Mitra",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No.105Thu-1C-09:30:00-10:25:00-Room No.105Tue-1B-09:30:00-10:25:00-Room No.105"
+  },
+  {
+    "serial_no": "71",
+    "type": "timetable",
+    "code": "MA 820",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20820&view=",
+    "name": "Stochastic Processes",
+    "course_type": "Theory",
+    "instructor": "I - Ayan Bhattacharya",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Room No. 113Wed-7A-11:05:00-12:30:00-Room No. 113"
+  },
+  {
+    "serial_no": "72",
+    "type": "timetable",
+    "code": "MA 824",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20824&view=",
+    "name": "Functional Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Saikat Mazumdar",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Room No. 216Thu-8B-14:00:00-15:25:00-Room No. 216"
+  },
+  {
+    "serial_no": "73",
+    "type": "timetable",
+    "code": "MA 842",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20842&view=",
+    "name": "Topics in Algebra II",
+    "course_type": "Theory",
+    "instructor": "I - Saurav Bhaumik",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Room No. 113Thu-2C-10:35:00-11:30:00-Room No. 113Tue-2B-10:35:00-11:30:00-Room No. 113"
+  },
+  {
+    "serial_no": "74",
+    "type": "timetable",
+    "code": "MA 844",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20844&view=",
+    "name": "Topics in Analysis II",
+    "course_type": "Theory",
+    "instructor": "I - Mayukh Mukherjee",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No.105Tue-10A-14:00:00-15:25:00-Room No.105"
+  },
+  {
+    "serial_no": "75",
+    "type": "timetable",
+    "code": "MA 848",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20848&view=",
+    "name": "Topics in Geometry II",
+    "course_type": "Theory",
+    "instructor": "I - Suman Kumar Sahoo",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No.105Thu-9B-15:30:00-16:55:00-Room No.105"
+  },
+  {
+    "serial_no": "76",
+    "type": "timetable",
+    "code": "MA 852",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20852&view=",
+    "name": "Topics in Number Theory II",
+    "course_type": "Theory",
+    "instructor": "I - Ravi Raghunathan",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Room No.105Thu-12C-17:05:00-18:00:00-Room No.105Tue-12B-17:05:00-18:00:00-Room No.105"
+  },
+  {
+    "serial_no": "77",
+    "type": "timetable",
+    "code": "MA 862",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20862&view=",
+    "name": "Combinatorics II",
+    "course_type": "Theory",
+    "instructor": "I - Debsoumya Chakraborti",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No. 216Tue-10A-14:00:00-15:25:00-Room No. 216"
+  },
+  {
+    "serial_no": "78",
+    "type": "timetable",
+    "code": "MA 867",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MA%20867&view=",
+    "name": "Statistical Modelling- I",
+    "course_type": "Theory",
+    "instructor": "I - Monika Bhattacharjee",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 113Thu-9B-15:30:00-16:55:00-Room No. 113"
+  },
+  {
+    "serial_no": "79",
+    "type": "timetable",
+    "code": "MAS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MAS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Mallesham Kummari",
+    "slot": ""
+  },
+  {
+    "serial_no": "80",
+    "type": "tutorial",
+    "code": "SI 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20404&view=",
+    "name": "Applied Stochastic Processes",
+    "course_type": "Theory",
+    "instructor": "I - Koushik Saha",
+    "slot": "XWed-XA-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "81",
+    "type": "timetable",
+    "code": "SI 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20404&view=",
+    "name": "Applied Stochastic Processes",
+    "course_type": "Theory",
+    "instructor": "I - Koushik Saha",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No. 114Wed-5A-08:00:00-09:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "82",
+    "type": "timetable",
+    "code": "SI 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20404&view=",
+    "name": "Applied Stochastic Processes",
+    "course_type": "Theory",
+    "instructor": "I - Koushik Saha",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No. 114Wed-5A-08:00:00-09:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "83",
+    "type": "tutorial",
+    "code": "SI 404",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20404&view=",
+    "name": "Applied Stochastic Processes",
+    "course_type": "Theory",
+    "instructor": "I - Koushik Saha",
+    "slot": "XWed-XA-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "84",
+    "type": "timetable",
+    "code": "SI 416",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20416&view=",
+    "name": "Optimization",
+    "course_type": "Theory",
+    "instructor": "I - Manas Nitin Rachh",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "85",
+    "type": "tutorial",
+    "code": "SI 422",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20422&view=",
+    "name": "Regression Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Radhendushka Srivastava",
+    "slot": "XWed-X1-14:00:00-14:55:00-"
+  },
+  {
+    "serial_no": "86",
+    "type": "timetable",
+    "code": "SI 422",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20422&view=",
+    "name": "Regression Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Radhendushka Srivastava",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 216Wed-6A-09:30:00-10:55:00-Room No. 216"
+  },
+  {
+    "serial_no": "87",
+    "type": "timetable",
+    "code": "SI 424",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20424&view=",
+    "name": "Statistical Inference I",
+    "course_type": "Theory",
+    "instructor": "I - Parthanil Roy",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "88",
+    "type": "tutorial",
+    "code": "SI 424",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20424&view=",
+    "name": "Statistical Inference I",
+    "course_type": "Theory",
+    "instructor": "I - Parthanil Roy",
+    "slot": "12Mon-12A-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "89",
+    "type": "tutorial",
+    "code": "SI 426",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20426&view=",
+    "name": "Algorithms",
+    "course_type": "Theory",
+    "instructor": "I - Krishnan Sivasubramanian",
+    "slot": "XMon-XE-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "90",
+    "type": "timetable",
+    "code": "SI 426",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20426&view=",
+    "name": "Algorithms",
+    "course_type": "Theory",
+    "instructor": "I - Krishnan Sivasubramanian",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Room No. 216Tue-4A-08:00:00-09:25:00-Room No. 216"
+  },
+  {
+    "serial_no": "91",
+    "type": "tutorial",
+    "code": "SI 509",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20509&view=",
+    "name": "Time Series Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Debraj Das",
+    "slot": "XWed-X2-15:00:00-15:55:00-"
+  },
+  {
+    "serial_no": "92",
+    "type": "timetable",
+    "code": "SI 509",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20509&view=",
+    "name": "Time Series Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Debraj Das",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No. 216Tue-11A-15:30:00-16:55:00-Room No. 216"
+  },
+  {
+    "serial_no": "93",
+    "type": "timetable",
+    "code": "SI 526",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20526&view=",
+    "name": "Experimental Designs",
+    "course_type": "Theory",
+    "instructor": "I - Ashish Das",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Room No. 216Thu-3C-11:35:00-12:30:00-Room No. 216Tue-3B-11:35:00-12:30:00-Room No. 216"
+  },
+  {
+    "serial_no": "94",
+    "type": "timetable",
+    "code": "SI 527",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20527&view=",
+    "name": "Introduction to Derivative Pricing",
+    "course_type": "Theory",
+    "instructor": "I - K. Sureshkumar",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No. 216Wed-5A-08:00:00-09:25:00-Room No. 216"
+  },
+  {
+    "serial_no": "95",
+    "type": "timetable",
+    "code": "SI 527",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20527&view=",
+    "name": "Introduction to Derivative Pricing",
+    "course_type": "Theory",
+    "instructor": "I - K. Sureshkumar",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Room No. 216Wed-5A-08:00:00-09:25:00-Room No. 216"
+  },
+  {
+    "serial_no": "96",
+    "type": "timetable",
+    "code": "SI 541",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20541&view=",
+    "name": "Statistical Epidemiology",
+    "course_type": "Theory",
+    "instructor": "I - Girish Arun ArasI - Siuli Mukhopadhyay",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Room No. 114Thu-8B-14:00:00-15:25:00-Room No. 114"
+  },
+  {
+    "serial_no": "97",
+    "type": "timetable",
+    "code": "SI 544",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20544&view=",
+    "name": "Martingale Theory",
+    "course_type": "Theory",
+    "instructor": "I - Niranjan Balachandran",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No.105Wed-6A-09:30:00-10:55:00-Room No.105"
+  },
+  {
+    "serial_no": "98",
+    "type": "timetable",
+    "code": "SI 598",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=SI%20598&view=",
+    "name": "Project (Stage II)",
+    "course_type": "Other Project",
+    "instructor": "I - Anusha Mangala Krishnan",
+    "slot": ""
+  }
+]

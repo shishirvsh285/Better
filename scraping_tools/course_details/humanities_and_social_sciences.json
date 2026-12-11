@@ -1,0 +1,172 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "HS 106",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20106&view=",
+    "name": "Past and Present",
+    "course_type": "Theory",
+    "instructor": "I - Smriti Haricharan",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Class Room : LC 202Wed-5A-08:00:00-09:25:00-Class Room : LC 202"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "HS 106",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20106&view=",
+    "name": "Past and Present",
+    "course_type": "Theory",
+    "instructor": "I - Naina Manjrekar",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Class Room : LC 202Thu-12C-17:05:00-18:00:00-Class Room : LC 202Tue-12B-17:05:00-18:00:00-Class Room : LC 202"
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "HS 112",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20112&view=",
+    "name": "Introduction to the Arts",
+    "course_type": "Theory",
+    "instructor": "I - A.P. Rajaram",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Class Room : LC 302Thu-12C-17:05:00-18:00:00-Class Room : LC 302Tue-12B-17:05:00-18:00:00-Class Room : LC 302"
+  },
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "HS 250",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20250&view=",
+    "name": "Environmental Studies",
+    "course_type": "Non-credit",
+    "instructor": "A - Ilito H. AchumiI - Ranjan Kumar Panda",
+    "slot": ""
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "HS 420",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20420&view=",
+    "name": "Philosophy of Mind",
+    "course_type": "Theory",
+    "instructor": "I - Ranjan Kumar Panda",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "HS 451",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20451&view=",
+    "name": "Cognition and Emotion",
+    "course_type": "Theory",
+    "instructor": "I - Rashmi Gupta",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "HS 474",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20474&view=",
+    "name": "Postmodernism and Philosophy",
+    "course_type": "Theory",
+    "instructor": "I - Pravesh Jung Golay",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "HS 474",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20474&view=",
+    "name": "Postmodernism and Philosophy",
+    "course_type": "Theory",
+    "instructor": "I - Pravesh Jung Golay",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "HS 621",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20621&view=",
+    "name": "Contemporary Indian Philosophy",
+    "course_type": "Theory",
+    "instructor": "I - Ratikanta Panda",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "HS 623",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20623&view=",
+    "name": "Problems in Social Ethics",
+    "course_type": "Theory",
+    "instructor": "I - Siby K. George",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "HS 624",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20624&view=",
+    "name": "Contemporary Issues in Philosophy of Mind",
+    "course_type": "Theory",
+    "instructor": "I - Rajakishore Nath",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "HS 629",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20629&view=",
+    "name": "Ecology and Society",
+    "course_type": "Theory",
+    "instructor": "I - Sarmistha Pattanaik",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "HS 654",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20654&view=",
+    "name": "Performance Historiography and Documentation",
+    "course_type": "Theory",
+    "instructor": "I - A.P. Rajaram",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "HS 701",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20701&view=",
+    "name": "Development, Technology and Global Order",
+    "course_type": "Theory",
+    "instructor": "I - Anush Kapadia",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "HS 706",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20706&view=",
+    "name": "Classical Indian Thought in Modern Times",
+    "course_type": "Theory",
+    "instructor": "I - Mrinal Kaul",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "HS 842",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20842&view=",
+    "name": "Philosophy of Language in Sanskrit Literature",
+    "course_type": "Theory",
+    "instructor": "I - Malhar Arvind Kulkarni",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "HS 864",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=HS%20864&view=",
+    "name": "Advanced Topics in Science and Technology Studies",
+    "course_type": "Theory",
+    "instructor": "I - Mahendra Dindayal Shahare",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-130 CWed-6A-09:30:00-10:55:00-130 C"
+  }
+]

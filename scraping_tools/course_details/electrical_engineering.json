@@ -1,0 +1,662 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "EE 114",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20114&view=",
+    "name": "Power Engineering - I",
+    "course_type": "Theory",
+    "instructor": "I - Anupama KowliI - Shrikrishna Vyankatesh Kulkarni",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LH 101Tue-11A-15:30:00-16:55:00-Class Room : LH 101"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "EE 115",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20115&view=",
+    "name": "Electrical Machines and Drives",
+    "course_type": "Theory",
+    "instructor": "I - Anupama Kowli",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "EE 207",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20207&view=",
+    "name": "Electronic Devices & Circuits",
+    "course_type": "Theory",
+    "instructor": "I - Ashwin Arunkumar Seshia",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "EE 242",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20242&view=",
+    "name": "Power Electronics and Power Systems",
+    "course_type": "Theory",
+    "instructor": "I - Anil Manohar Kulkarni",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "EE 302",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20302&view=",
+    "name": "Control Systems",
+    "course_type": "Theory",
+    "instructor": "I - Dwaipayan Mukherjee",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "EE 309",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20309&view=",
+    "name": "Microprocessors",
+    "course_type": "Theory",
+    "instructor": "I - Shalabh Gupta",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "EE 344",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20344&view=",
+    "name": "Electronic Design Lab",
+    "course_type": "Lab",
+    "instructor": "A - Apurba Narayan BhattacharyaI - Anil Gopalan KottantharayilI - Himanshu J. BahiratI - Narendra ShiradkarI - Parthib KhoundI - Satish MulletiI - Sudip  NagI - Veeresh Vidyadhar Deshpande",
+    "slot": "L  Wed-LX-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "26",
+    "type": "timetable",
+    "code": "EE 354",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20354&view=",
+    "name": "Signal Processing - II",
+    "course_type": "Theory",
+    "instructor": "I - Kumar Appaiah",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "EE 451",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20451&view=",
+    "name": "Supervised Research Exposition",
+    "course_type": "Other Project",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "EE 462",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20462&view=",
+    "name": "Digital Signal Processing Software and Hardware Lab",
+    "course_type": "Lab",
+    "instructor": "I - Srikanth Raj Chetupalli",
+    "slot": "L  Wed-LX-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "EE 466",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20466&view=",
+    "name": "Communication Systems � II",
+    "course_type": "Theory",
+    "instructor": "I - Sibi raj Bhaskaran Pillai",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "EE 491",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20491&view=",
+    "name": "BTP I",
+    "course_type": "Other Project",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "EE 492",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20492&view=",
+    "name": "BTP II",
+    "course_type": "Other Project",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "EE 602",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20602&view=",
+    "name": "Radar Systems",
+    "course_type": "Theory",
+    "instructor": "I - Debidas  Kundu",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "EE 605",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20605&view=",
+    "name": "Error Correcting Codes",
+    "course_type": "Theory",
+    "instructor": "I - Saravanan Vijayakumaran",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "EE 606",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20606&view=",
+    "name": "Fibre Optic Communications",
+    "course_type": "Theory",
+    "instructor": "I - Arun Surendran",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "EE 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20610&view=",
+    "name": "Image Processing",
+    "course_type": "Theory",
+    "instructor": "I - Satish Mulleti",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "EE6106",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE6106&view=",
+    "name": "Online Learning and Optimisation",
+    "course_type": "Theory",
+    "instructor": "I - Nikhil Prakash Karamchandani",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "EE6108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE6108&view=",
+    "name": "Advanced Electrical Machine Design",
+    "course_type": "Theory",
+    "instructor": "I - P. Baylon Godfrey Fernandes",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "EE 613",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20613&view=",
+    "name": "Nonlinear Dynamical Systems",
+    "course_type": "Theory",
+    "instructor": "I - Parthib Khound",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "EE 615",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20615&view=",
+    "name": "Control and Computational Laboratory",
+    "course_type": "Lab",
+    "instructor": "I - Debraj Chakraborty",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "EE 619",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20619&view=",
+    "name": "Radio Frequency Microelectronics Chip Design",
+    "course_type": "Theory",
+    "instructor": "I - Rahul Singh",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "EE 620",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20620&view=",
+    "name": "Physics of Transistors",
+    "course_type": "Theory",
+    "instructor": "I - Ashwin Awadhootshastri Tulapurkar",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "42",
+    "type": "timetable",
+    "code": "EE 621",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20621&view=",
+    "name": "Markov Chains and Queuing Systems",
+    "course_type": "Theory",
+    "instructor": "I - Gaurav Sudhir Kasbekar",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "EE 622",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20622&view=",
+    "name": "Optimal Control Systems",
+    "course_type": "Theory",
+    "instructor": "I - Madhu Nagraj Belur",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "44",
+    "type": "timetable",
+    "code": "EE 636",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20636&view=",
+    "name": "Matrix Computations",
+    "course_type": "Theory",
+    "instructor": "I - Harish Kumar Pillai",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "EE 654",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20654&view=",
+    "name": "Power Electronics - II",
+    "course_type": "Theory",
+    "instructor": "I - Anshuman Narendra Deo Shukla",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "46",
+    "type": "timetable",
+    "code": "EE 656",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20656&view=",
+    "name": "Electrical Machine Analysis and Control",
+    "course_type": "Theory",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "EE 658",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20658&view=",
+    "name": "Power System Dynamics and Control",
+    "course_type": "Theory",
+    "instructor": "I - Anil Manohar Kulkarni",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "EE 672",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20672&view=",
+    "name": "Microelectronics Lab",
+    "course_type": "Lab",
+    "instructor": "I - Dipankar Saha",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "EE 673",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20673&view=",
+    "name": "Power Systems & Power Electronics Laboratory",
+    "course_type": "Lab",
+    "instructor": "A - Prashant NavalkarI - Anwesha  Mukhopadhyay",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "51",
+    "type": "timetable",
+    "code": "EE 678",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20678&view=",
+    "name": "Wavelets",
+    "course_type": "Theory",
+    "instructor": "I - Vikram Manohar Gadre",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "52",
+    "type": "timetable",
+    "code": "EE 679",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20679&view=",
+    "name": "Speech Processing",
+    "course_type": "Theory",
+    "instructor": "I - Srikanth Raj Chetupalli",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "53",
+    "type": "timetable",
+    "code": "EE 686",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20686&view=",
+    "name": "H V D C Transmission",
+    "course_type": "Theory",
+    "instructor": "I - Himanshu J. Bahirat",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "EE 691",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20691&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "55",
+    "type": "timetable",
+    "code": "EE 692",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20692&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "56",
+    "type": "timetable",
+    "code": "EE 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "EE 699",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20699&view=",
+    "name": "Delta Sigma Data Converters and their Applications",
+    "course_type": "Theory",
+    "instructor": "I - Maryam Shojaei Baghini",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "EE7002",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE7002&view=",
+    "name": "RF Communication Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Jayanta Mukherjee",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "59",
+    "type": "timetable",
+    "code": "EE 702",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20702&view=",
+    "name": "Computer Vision",
+    "course_type": "Theory",
+    "instructor": "I - Subhasis Chaudhuri",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "60",
+    "type": "timetable",
+    "code": "EE 705",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20705&view=",
+    "name": "V L S I Design Lab",
+    "course_type": "Lab",
+    "instructor": "I - Laxmeesha Somappa",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "EE 706",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20706&view=",
+    "name": "Communication Networks",
+    "course_type": "Theory",
+    "instructor": "I - Sharayu Moharir",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "62",
+    "type": "timetable",
+    "code": "EE 708",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20708&view=",
+    "name": "Information Theory  & Coding",
+    "course_type": "Theory",
+    "instructor": "C - Bikash Kumar Dey",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "63",
+    "type": "timetable",
+    "code": "EE 712",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20712&view=",
+    "name": "Embedded Systems Design",
+    "course_type": "Theory",
+    "instructor": "I - Sudip  Nag",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "64",
+    "type": "timetable",
+    "code": "EE 719",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20719&view=",
+    "name": "Mixed-Signal VLSI Design",
+    "course_type": "Theory",
+    "instructor": "I - Rajesh Harishchandra Zele",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "65",
+    "type": "timetable",
+    "code": "EE 721",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20721&view=",
+    "name": "Hardware Description",
+    "course_type": "Theory",
+    "instructor": "I - Debanjan Bhowmik",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "66",
+    "type": "timetable",
+    "code": "EE 724",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20724&view=",
+    "name": "Nanoelectronics",
+    "course_type": "Theory",
+    "instructor": "I - Bhaskaran Muralidharan",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "67",
+    "type": "timetable",
+    "code": "EE 727",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20727&view=",
+    "name": "Physics of Nanoscale Devices - II",
+    "course_type": "Theory",
+    "instructor": "I - Swaroop Ganguly",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "68",
+    "type": "timetable",
+    "code": "EE 728",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20728&view=",
+    "name": "Growth and Characterization of Nano-electronic Materials",
+    "course_type": "Theory",
+    "instructor": "I - Sandip Mondal",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "69",
+    "type": "timetable",
+    "code": "EE 735",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20735&view=",
+    "name": "Microelectronics Simulations Lab",
+    "course_type": "Lab",
+    "instructor": "I - Swaroop Ganguly",
+    "slot": "L  Wed-LX-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "70",
+    "type": "timetable",
+    "code": "EE 739",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20739&view=",
+    "name": "Processor Design",
+    "course_type": "Theory",
+    "instructor": "I - Virendra Singh",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "71",
+    "type": "timetable",
+    "code": "EE 740",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20740&view=",
+    "name": "Advanced Data Network",
+    "course_type": "Theory",
+    "instructor": "I - Prasanna S. Chaporkar",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Tue-4A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "72",
+    "type": "timetable",
+    "code": "EE 746",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20746&view=",
+    "name": "Neuromorphic Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Veeresh Vidyadhar Deshpande",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "73",
+    "type": "timetable",
+    "code": "EE 749",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20749&view=",
+    "name": "Decentralized Control of Complex Systems",
+    "course_type": "Theory",
+    "instructor": "I - Rohit Yashodhar Parasnis",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "74",
+    "type": "timetable",
+    "code": "EE 764",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20764&view=",
+    "name": "Wireless & Mobile Communication",
+    "course_type": "Theory",
+    "instructor": "I - Kumar Appaiah",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "75",
+    "type": "timetable",
+    "code": "EE 767",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20767&view=",
+    "name": "Photonics System Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Kasturi Saha",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "76",
+    "type": "timetable",
+    "code": "EE 769",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20769&view=",
+    "name": "Introduction to Machine Learning",
+    "course_type": "Theory",
+    "instructor": "I - Jayakrishnan Nair",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "77",
+    "type": "timetable",
+    "code": "EE 772",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20772&view=",
+    "name": "Smart Grids",
+    "course_type": "Theory",
+    "instructor": "I - Shreevardhan Arunchandra Soman",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "78",
+    "type": "timetable",
+    "code": "EE 780",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20780&view=",
+    "name": "Terahertz : Technology & Applications",
+    "course_type": "Theory",
+    "instructor": "I - Siddhartha Duttagupta",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "79",
+    "type": "timetable",
+    "code": "EE 782",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20782&view=",
+    "name": "Advanced Topics in Machine Learning",
+    "course_type": "Theory",
+    "instructor": "I - D. Manjunath",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "80",
+    "type": "timetable",
+    "code": "EE 784",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20784&view=",
+    "name": "2D Materials and Devices",
+    "course_type": "Theory",
+    "instructor": "I - Saurabh Vijaykumar Lodha",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "81",
+    "type": "timetable",
+    "code": "EE 789",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20789&view=",
+    "name": "Algorithmic Design of Digital Systems",
+    "course_type": "Theory",
+    "instructor": "I - Madhav Pandurang Desai",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "82",
+    "type": "timetable",
+    "code": "EE 790",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20790&view=",
+    "name": "Solar Photovoltaics: Photons to Farms",
+    "course_type": "Theory",
+    "instructor": "I - Narendra Shiradkar",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "83",
+    "type": "timetable",
+    "code": "EE 791",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20791&view=",
+    "name": "Power Electronic Converters for Renewable Energy",
+    "course_type": "Theory",
+    "instructor": "I - Vivek Agarwal",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "84",
+    "type": "timetable",
+    "code": "EE 799",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EE%20799&view=",
+    "name": "Advanced Antennas",
+    "course_type": "Theory",
+    "instructor": "I - Anirban Sarkar",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "85",
+    "type": "timetable",
+    "code": "EES801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=EES801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Kishore Chatterjee",
+    "slot": ""
+  }
+]

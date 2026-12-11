@@ -1,0 +1,312 @@
+[
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "CS 108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20108&view=",
+    "name": "Software Systems Lab",
+    "course_type": "Lab",
+    "instructor": "I - Rushikesh Krishnakant Joshi",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "12",
+    "type": "timetable",
+    "code": "CS 108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20108&view=",
+    "name": "Software Systems Lab",
+    "course_type": "Lab",
+    "instructor": "I - Rushikesh Krishnakant Joshi",
+    "slot": "3  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "CS 108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20108&view=",
+    "name": "Software Systems Lab",
+    "course_type": "Lab",
+    "instructor": "I - Rushikesh Krishnakant Joshi",
+    "slot": "7  Mon-3A-11:35:00-12:30:00-Class Room : LH 101"
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "CS 108",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20108&view=",
+    "name": "Software Systems Lab",
+    "course_type": "Lab",
+    "instructor": "I - Rushikesh Krishnakant Joshi",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Class Room : LH 101"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "CS 213",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20213&view=",
+    "name": "Data Structures and Algorithms",
+    "course_type": "Theory",
+    "instructor": "I - Milind Ashok Sohoni",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-CC103Wed-5A-08:00:00-09:25:00-CC103"
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "CS 218",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20218&view=",
+    "name": "Design and Analysis of Algorithms",
+    "course_type": "Theory",
+    "instructor": "I - Vishnu Verambudi Narayan",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "CS 224",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20224&view=",
+    "name": "Computer Networks",
+    "course_type": "Theory",
+    "instructor": "I - Bhaskaran Raman",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "24",
+    "type": "timetable",
+    "code": "CS 228",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20228&view=",
+    "name": "Logic for Computer Science",
+    "course_type": "Theory",
+    "instructor": "I - Supratik Chakraborty",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Wed-5A-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "CS 310",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20310&view=",
+    "name": "Automata Theory",
+    "course_type": "Theory",
+    "instructor": "I - G Sivakumar",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-KR 125Wed-5A-08:00:00-09:25:00-KR 125"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "CS 385",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20385&view=",
+    "name": "B.Tech. Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "CS 396",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20396&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "CS 485",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20485&view=",
+    "name": "R & D Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "CS 490",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20490&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "CS 492",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20492&view=",
+    "name": "BTP I",
+    "course_type": "Other Project",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "CS 496",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20496&view=",
+    "name": "BTP II",
+    "course_type": "Other Project",
+    "instructor": "I - Manas ThakurI - Mythili VutukuruI - Rohit GurjarI - S. Akshay",
+    "slot": ""
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "CS 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20594&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Milind Ashok SohoniI - Swaprava Nath",
+    "slot": ""
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "CS6002",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS6002&view=",
+    "name": "Selected Areas of Mechanism Design",
+    "course_type": "Theory",
+    "instructor": "I - Swaprava Nath",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-CC 101Tue-11A-15:30:00-16:55:00-CC 101"
+  },
+  {
+    "serial_no": "42",
+    "type": "timetable",
+    "code": "CS6102",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS6102&view=",
+    "name": "Implementation Security in Cryptography",
+    "course_type": "Theory",
+    "instructor": "I - Sayandeep Saha",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-CC 101Thu-8B-14:00:00-15:25:00-CC 101"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "CS6103",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS6103&view=",
+    "name": "Human-Centered AI: From Learning Models to Responsible Systems",
+    "course_type": "Seminar",
+    "instructor": "I - Arpit Agarwal",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "CS 691",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20691&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Arpit AgarwalI - Manoj Prabhakaran",
+    "slot": ""
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "CS 692",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20692&view=",
+    "name": "R & D Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Arpit AgarwalI - Manoj Prabhakaran",
+    "slot": ""
+  },
+  {
+    "serial_no": "51",
+    "type": "timetable",
+    "code": "CS 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Arpit AgarwalI - Manoj Prabhakaran",
+    "slot": ""
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "CS 713",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20713&view=",
+    "name": "Special Topics in Automata and Logics",
+    "course_type": "Theory",
+    "instructor": "I - Bharat Gopichand Adsul",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-CC 105Thu-1C-09:30:00-10:25:00-CC 105Tue-1B-09:30:00-10:25:00-CC 105"
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "CS 738",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20738&view=",
+    "name": "Concepts, Algorithms and Tools for Model Checking",
+    "course_type": "Theory",
+    "instructor": "I - Paritosh K. Pandya",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-CC 105Thu-9B-15:30:00-16:55:00-CC 105"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "CS 752",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20752&view=",
+    "name": "System Dynamics: Modeling & Simulation for Development",
+    "course_type": "Theory",
+    "instructor": "I - Om P. Damani",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "CS 760",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20760&view=",
+    "name": "Topics in Computational Complexity",
+    "course_type": "Theory",
+    "instructor": "I - Vishwas  Bhargava",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-KR 125Thu-9B-15:30:00-16:55:00-KR 125"
+  },
+  {
+    "serial_no": "65",
+    "type": "timetable",
+    "code": "CS 778",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20778&view=",
+    "name": "M.S. R&D 2",
+    "course_type": "Other Project",
+    "instructor": "I - Chethan KamathI - Purushottam Shrinivas Kulkarni",
+    "slot": ""
+  },
+  {
+    "serial_no": "71",
+    "type": "timetable",
+    "code": "CS 791",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20791&view=",
+    "name": "Probabilistic Foundations of AI",
+    "course_type": "Theory",
+    "instructor": "I - Sunita Bishwanath Sarawagi",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-CC103Thu-1C-09:30:00-10:25:00-CC103Tue-1B-09:30:00-10:25:00-CC103"
+  },
+  {
+    "serial_no": "74",
+    "type": "timetable",
+    "code": "CS 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CS%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Avishek GhoshI - Shivaram Kalyanakrishnan",
+    "slot": ""
+  },
+  {
+    "serial_no": "75",
+    "type": "timetable",
+    "code": "CSS801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CSS801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Suyash Prakash Awate",
+    "slot": ""
+  },
+  {
+    "serial_no": "76",
+    "type": "timetable",
+    "code": "CSS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CSS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Suyash Prakash Awate",
+    "slot": ""
+  }
+]

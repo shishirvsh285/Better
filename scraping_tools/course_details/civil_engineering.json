@@ -1,0 +1,192 @@
+[
+  {
+    "serial_no": "7",
+    "type": "timetable",
+    "code": "CE 204",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20204&view=",
+    "name": "Engineering Surveying",
+    "course_type": "Theory",
+    "instructor": "A - Sanchari  ThakurI - RAAJ Ramsankaran",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "CE3618",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE3618&view=",
+    "name": "Advanced Structural Design",
+    "course_type": "Theory",
+    "instructor": "I - Siddhartha Ghosh",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No. 208Thu-1C-09:30:00-10:25:00-Room No. 208Tue-1B-09:30:00-10:25:00-Room No. 208"
+  },
+  {
+    "serial_no": "30",
+    "type": "tutorial",
+    "code": "CE3618",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE3618&view=",
+    "name": "Advanced Structural Design",
+    "course_type": "Theory",
+    "instructor": "I - Siddhartha Ghosh",
+    "slot": "XMon-XE-08:00:00-09:25:00-"
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "CE 410",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20410&view=",
+    "name": "Introduction to Offshore Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Gowri Shankar  C.",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No. 209Thu-1C-09:30:00-10:25:00-Room No. 209Tue-1B-09:30:00-10:25:00-Room No. 209"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "CE 420",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20420&view=",
+    "name": "Concrete Technology",
+    "course_type": "Theory",
+    "instructor": "I - Prakash Nanthagopalan",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Room No. 208Thu-12C-17:05:00-18:00:00-Room No. 208Tue-12B-17:05:00-18:00:00-Room No. 208"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "CE 448",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20448&view=",
+    "name": "Prestressed Concrete Design",
+    "course_type": "Theory",
+    "instructor": "I - Najeeb Mohammad Shariff",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 208Thu-9B-15:30:00-16:55:00-Room No. 208"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "CE 462",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20462&view=",
+    "name": "Elements of Structural Dynamics",
+    "course_type": "Theory",
+    "instructor": "I - Ravi Sinha",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No. 209Tue-11A-15:30:00-16:55:00-Room No. 209"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "CE 488",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20488&view=",
+    "name": "Environmental Geotechnics",
+    "course_type": "Theory",
+    "instructor": "I - Devendra Narain Singh",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 208Wed-6A-09:30:00-10:55:00-Room No. 208"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "CE 491",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20491&view=",
+    "name": "Integrated Design Project",
+    "course_type": "Other Project",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "CE 492",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20492&view=",
+    "name": "Reinforced Earth",
+    "course_type": "Theory",
+    "instructor": "I - Bhamidipati Venkata Surya viswanadham",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No. 208Tue-10A-14:00:00-15:25:00-Room No. 208"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "CE 495",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20495&view=",
+    "name": "BTP II",
+    "course_type": "Other Project",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "CE 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20594&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "CE 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "CE 695",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20695&view=",
+    "name": "R & D Project",
+    "course_type": "Other Project",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "74",
+    "type": "timetable",
+    "code": "CE 773",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20773&view=",
+    "name": "Geometric Design and Analysis of High-Speed Roadways",
+    "course_type": "Theory",
+    "instructor": "I - Avijit Maji",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "78",
+    "type": "timetable",
+    "code": "CE 797",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20797&view=",
+    "name": "I Stage Project",
+    "course_type": "Project Stage 1",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "79",
+    "type": "timetable",
+    "code": "CE 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  },
+  {
+    "serial_no": "80",
+    "type": "timetable",
+    "code": "CE 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CE%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Bellie Sivakumar",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "81",
+    "type": "timetable",
+    "code": "CES801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CES801&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Tom V. Mathew",
+    "slot": ""
+  }
+]

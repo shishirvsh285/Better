@@ -1,0 +1,582 @@
+[
+  {
+    "serial_no": "1",
+    "type": "tutorial",
+    "code": "MM 105",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20105&view=",
+    "name": "It�s a materials world!",
+    "course_type": "Theory",
+    "instructor": "I -  - Avradeep  PalI -  - Parag Kishore Bhargava",
+    "slot": "XWed-X1-14:00:00-14:55:00-Class Room : LC 001"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "MM 105",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20105&view=",
+    "name": "It�s a materials world!",
+    "course_type": "Theory",
+    "instructor": "I - Avradeep PalI - Parag Kishore Bhargava",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Class Room : LC 001Wed-7A-11:05:00-12:30:00-Class Room : LC 001"
+  },
+  {
+    "serial_no": "5",
+    "type": "timetable",
+    "code": "MM 218",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20218&view=",
+    "name": "Process Kinetics and Transport",
+    "course_type": "Theory",
+    "instructor": "I - Deepoo KumarI - Nurni Neelakantan Viswanathan",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "6",
+    "type": "timetable",
+    "code": "MM 218",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20218&view=",
+    "name": "Process Kinetics and Transport",
+    "course_type": "Theory",
+    "instructor": "I - Deepoo KumarI - Nurni Neelakantan Viswanathan",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "7",
+    "type": "tutorial",
+    "code": "MM 220",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20220&view=",
+    "name": "Computation Lab",
+    "course_type": "Lab",
+    "instructor": "I - Hina Amol GokhaleI - Prita Pant",
+    "slot": "LFri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "8",
+    "type": "timetable",
+    "code": "MM 220",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20220&view=",
+    "name": "Computation Lab",
+    "course_type": "Lab",
+    "instructor": "I - Hina Amol GokhaleI - Prita Pant",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "MM 222",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20222&view=",
+    "name": "Electrochemistry of Materials and its Applications",
+    "course_type": "Theory",
+    "instructor": "I - Amartya MukhopadhyayI - Vijayshankar Dandapani",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "10",
+    "type": "timetable",
+    "code": "MM 222",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20222&view=",
+    "name": "Electrochemistry of Materials and its Applications",
+    "course_type": "Theory",
+    "instructor": "I - Amartya MukhopadhyayI - Vijayshankar Dandapani",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "11",
+    "type": "timetable",
+    "code": "MM 224",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20224&view=",
+    "name": "Electrochemistry and Corrosion Lab",
+    "course_type": "Lab",
+    "instructor": "I - Darothi  BairagiI - Karthikeyan  Hariharan",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "12",
+    "type": "tutorial",
+    "code": "MM 224",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20224&view=",
+    "name": "Electrochemistry and Corrosion Lab",
+    "course_type": "Lab",
+    "instructor": "I - Darothi  BairagiI - Karthikeyan  Hariharan",
+    "slot": "LFri-L4-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "13",
+    "type": "timetable",
+    "code": "MM 226",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20226&view=",
+    "name": "Supervised Learning Project",
+    "course_type": "Other Project",
+    "instructor": "I - Prita PantI - Tanushree H. Choudhury",
+    "slot": ""
+  },
+  {
+    "serial_no": "14",
+    "type": "timetable",
+    "code": "MM 324",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20324&view=",
+    "name": "Polymer Science and Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Mithun ChowdhuryI - Prasanna Kumar S Mural",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "15",
+    "type": "timetable",
+    "code": "MM 324",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20324&view=",
+    "name": "Polymer Science and Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Mithun ChowdhuryI - Prasanna Kumar S Mural",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "MM 337",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20337&view=",
+    "name": "Processing and Characterization of Non-metallic Materials (Lab)",
+    "course_type": "Lab",
+    "instructor": "I - Prasanna Kumar S MuralI - Sudhanshu Mallick",
+    "slot": "L  Mon-L1-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "17",
+    "type": "tutorial",
+    "code": "MM 337",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20337&view=",
+    "name": "Processing and Characterization of Non-metallic Materials (Lab)",
+    "course_type": "Lab",
+    "instructor": "I - Prasanna Kumar S MuralI - Sudhanshu Mallick",
+    "slot": "LThu-L3-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "MM 408",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20408&view=",
+    "name": "Mechanical Working of Metals",
+    "course_type": "Theory",
+    "instructor": "I - Indradev SamajdarI - Krishnaiyengar Narasimhan",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "MM 456",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20456&view=",
+    "name": "Materials Characterization Techniques",
+    "course_type": "Theory",
+    "instructor": "I - Sudhanshu MallickI - T R S Prasanna",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "MM 492",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20492&view=",
+    "name": "B.Tech Project I",
+    "course_type": "Other Project",
+    "instructor": "I - Avradeep Pal",
+    "slot": ""
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "MM 494",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20494&view=",
+    "name": "B.Tech Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Avradeep Pal",
+    "slot": ""
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "MM 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20594&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "-",
+    "slot": ""
+  },
+  {
+    "serial_no": "24",
+    "type": "timetable",
+    "code": "MM6002",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM6002&view=",
+    "name": "Principles and Applications of Ferroelectric and Piezoelectric Materials",
+    "course_type": "Theory",
+    "instructor": "I - Abhijeet Sangle",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "26",
+    "type": "timetable",
+    "code": "MM 618",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20618&view=",
+    "name": "Optoelectronic Properties, Materials and Devices",
+    "course_type": "Theory",
+    "instructor": "I - Tanushree H. Choudhury",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "MM 626",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20626&view=",
+    "name": "Thermomechanical Processing and Forming of Steel",
+    "course_type": "Theory",
+    "instructor": "I - Arka  MandalI - Prasad Manepalli",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Thu-2C-10:35:00-11:30:00-Tue-2B-10:35:00-11:30:00-"
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "MM 638",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20638&view=",
+    "name": "Polymer Blends and Composites",
+    "course_type": "Theory",
+    "instructor": "I - Arup Ranjan Bhattacharyya",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "MM 642",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20642&view=",
+    "name": "Modelling of Metallurgical Processes",
+    "course_type": "Theory",
+    "instructor": "I - Sanjay Chandra",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "MM 650",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20650&view=",
+    "name": "Protective Coatings",
+    "course_type": "Theory",
+    "instructor": "I - Smrutiranjan Parida",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "MM 652",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20652&view=",
+    "name": "Advanced Ceramics",
+    "course_type": "Theory",
+    "instructor": "I - Avradeep PalI - Titas Dasgupta",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "MM 656",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20656&view=",
+    "name": "Simulation and Optimisation",
+    "course_type": "Theory",
+    "instructor": "I - Sumit Saxena",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "MM 668",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20668&view=",
+    "name": "Computational Methods for Metal Forming Analysis",
+    "course_type": "Theory",
+    "instructor": "I - Krishnaiyengar Narasimhan",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "MM 677",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20677&view=",
+    "name": "Diffusion and Kinetics",
+    "course_type": "Theory",
+    "instructor": "I - Ajay Singh PanwarI - Arka  Mandal",
+    "slot": "3  Mon-3A-11:35:00-12:30:00-Thu-3C-11:35:00-12:30:00-Tue-3B-11:35:00-12:30:00-"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "MM 684",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20684&view=",
+    "name": "X-Ray Diffraction and Electron Microscopy",
+    "course_type": "Theory",
+    "instructor": "I - Indradev SamajdarI - T R S Prasanna",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "MM 691",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20691&view=",
+    "name": "Topics in Phase Transformations",
+    "course_type": "Theory",
+    "instructor": "I - Nithyanand Prabhu",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "MM 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Karthikeyan  HariharanI - T R S Prasanna",
+    "slot": ""
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "MM 700",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20700&view=",
+    "name": "Electrochemical and Materials Perspective in Energy Storage",
+    "course_type": "Theory",
+    "instructor": "I - Amartya Mukhopadhyay",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "MM 717",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20717&view=",
+    "name": "Electrochemical Materials Science",
+    "course_type": "Theory",
+    "instructor": "I - Darothi  Bairagi",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "MM 718",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20718&view=",
+    "name": "Laser Processing and Nanostructures",
+    "course_type": "Theory",
+    "instructor": "I - Shobha Shukla",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "MM 720",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20720&view=",
+    "name": "Organic Semiconductors and Devices",
+    "course_type": "Theory",
+    "instructor": "I - Dipti Gupta",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "42",
+    "type": "timetable",
+    "code": "MM 728",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20728&view=",
+    "name": "Topics in Corrosion Research",
+    "course_type": "Theory",
+    "instructor": "I - Karthikeyan  Hariharan",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "MM 746",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20746&view=",
+    "name": "Concepts of Advanced Polymer Science & Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Mithun Chowdhury",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "44",
+    "type": "timetable",
+    "code": "MM 749",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20749&view=",
+    "name": "Statistics and Probability for Materials Engineers",
+    "course_type": "Theory",
+    "instructor": "I - Hina Amol Gokhale",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "MM 751",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20751&view=",
+    "name": "Engineering Aspects of Desalination",
+    "course_type": "Theory",
+    "instructor": "I - Asis Kumar  Adak",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "46",
+    "type": "timetable",
+    "code": "MM 753",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20753&view=",
+    "name": "Micro-mechanics of Thin Films and Small Structures",
+    "course_type": "Theory",
+    "instructor": "I - Nagamani Jaya BalilaI - Prita Pant",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "MM 756",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20756&view=",
+    "name": "Physical Metallurgy and Mechanical Properties of Steels",
+    "course_type": "Theory",
+    "instructor": "I - Aparna Singh",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "48",
+    "type": "timetable",
+    "code": "MM 757",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20757&view=",
+    "name": "Electron Microscopy for Materials Science",
+    "course_type": "Theory",
+    "instructor": "I - Abhinandan Gangopadhyay",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Tue-10A-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "MM 758",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20758&view=",
+    "name": "Science and Technology of Light Alloys and Superalloys",
+    "course_type": "Theory",
+    "instructor": "I - Prasad Manepalli",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "MM 760",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20760&view=",
+    "name": "Case Studies in Multi-Scale Modelling of Materials",
+    "course_type": "Theory",
+    "instructor": "I - Ajay Singh PanwarI - Amrita Bhattacharya",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Computer Lab- 02Thu-9B-15:30:00-16:55:00-Computer Lab- 02"
+  },
+  {
+    "serial_no": "51",
+    "type": "timetable",
+    "code": "MM 761",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20761&view=",
+    "name": "Computational Laboratory - II",
+    "course_type": "Lab",
+    "instructor": "I - Anirban PatraI - Sanjay Chandra",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "52",
+    "type": "timetable",
+    "code": "MM 764",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20764&view=",
+    "name": "Materials Processing in Semiconductor Technology - II",
+    "course_type": "Theory",
+    "instructor": "I - Triratna Muneshwar",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Thu-1C-09:30:00-10:25:00-Tue-1B-09:30:00-10:25:00-"
+  },
+  {
+    "serial_no": "53",
+    "type": "timetable",
+    "code": "MM 766",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20766&view=",
+    "name": "Optical Characterization of Materials",
+    "course_type": "Theory",
+    "instructor": "I - Shobha Shukla",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Wed-6A-09:30:00-10:55:00-"
+  },
+  {
+    "serial_no": "54",
+    "type": "timetable",
+    "code": "MM 767",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20767&view=",
+    "name": "Semiconductor Processing Laboratory II",
+    "course_type": "Lab",
+    "instructor": "I - Tanushree H. ChoudhuryI - Triratna Muneshwar",
+    "slot": "L  Thu-L3-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "55",
+    "type": "timetable",
+    "code": "MM 769",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20769&view=",
+    "name": "Materials Processing & Characterization Laboratory II (Bulk Techniques)",
+    "course_type": "Lab",
+    "instructor": "I - Aswani YellaI - Titas Dasgupta",
+    "slot": "L  Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "56",
+    "type": "timetable",
+    "code": "MM 770",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20770&view=",
+    "name": "Principles of Sustainable Ironmaking",
+    "course_type": "Theory",
+    "instructor": "I - Somnath Amar Nath Basu",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "57",
+    "type": "timetable",
+    "code": "MM 771",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20771&view=",
+    "name": "Principles of Steelmaking, Refining and Casting",
+    "course_type": "Theory",
+    "instructor": "I - Jayasree BiswasI - Manish Marotrao Pande",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "58",
+    "type": "timetable",
+    "code": "MM 797",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20797&view=",
+    "name": "I Stage Project",
+    "course_type": "Project Stage 1",
+    "instructor": "I - Titas DasguptaI - Vijayshankar Dandapani",
+    "slot": ""
+  },
+  {
+    "serial_no": "59",
+    "type": "timetable",
+    "code": "MM 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "-",
+    "slot": ""
+  },
+  {
+    "serial_no": "60",
+    "type": "timetable",
+    "code": "MM 801",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20801&view=",
+    "name": "Specialty steels: Making and Casting",
+    "course_type": "Theory",
+    "instructor": "I - Manish Marotrao Pande",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "61",
+    "type": "timetable",
+    "code": "MM 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MM%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Nagamani Jaya Balila",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "62",
+    "type": "timetable",
+    "code": "MMS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=MMS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Arup Ranjan Bhattacharyya",
+    "slot": ""
+  }
+]

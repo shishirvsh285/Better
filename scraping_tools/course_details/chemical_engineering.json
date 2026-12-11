@@ -1,0 +1,382 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "CL 102",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20102&view=",
+    "name": "Material and Energy Balances",
+    "course_type": "Theory",
+    "instructor": "I - Yogendra Narayan Shastri",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LC 101Tue-11A-15:30:00-16:55:00-Class Room : LC 101"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "CL 102",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20102&view=",
+    "name": "Material and Energy Balances",
+    "course_type": "Theory",
+    "instructor": "I - Venkata Ramana Gundabala",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Class Room : LC 102Tue-11A-15:30:00-16:55:00-Class Room : LC 102"
+  },
+  {
+    "serial_no": "9",
+    "type": "timetable",
+    "code": "CL 232",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20232&view=",
+    "name": "Chemical Engineering Lab. I",
+    "course_type": "Lab",
+    "instructor": "I - Devang Vipin KhakharI - Guruswamy KumaraswamyI - Rajdip BandyopadhyayaI - Ratul DasguptaI - Supreet Saini",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "16",
+    "type": "timetable",
+    "code": "CL 250",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20250&view=",
+    "name": "Chemical Engineering Thermodynamics II",
+    "course_type": "Theory",
+    "instructor": "I - Jhumpa Adhikari",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No. 112Thu-1C-09:30:00-10:25:00-Room No. 112Tue-1B-09:30:00-10:25:00-Room No. 112"
+  },
+  {
+    "serial_no": "17",
+    "type": "timetable",
+    "code": "CL 305",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20305&view=",
+    "name": "Solid Mechanics",
+    "course_type": "Theory",
+    "instructor": "I - Mahesh S. Tirumkudulu",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 112Wed-6A-09:30:00-10:55:00-Room No. 112"
+  },
+  {
+    "serial_no": "18",
+    "type": "timetable",
+    "code": "CL 307",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20307&view=",
+    "name": "Chemical Industry Bootcamp",
+    "course_type": "Theory",
+    "instructor": "I - Sanjay Mahajani",
+    "slot": ""
+  },
+  {
+    "serial_no": "19",
+    "type": "timetable",
+    "code": "CL 308",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20308&view=",
+    "name": "Overview of Indian Chemical Industry",
+    "course_type": "Theory",
+    "instructor": "I - Sanjay Mahajani",
+    "slot": ""
+  },
+  {
+    "serial_no": "20",
+    "type": "timetable",
+    "code": "CL 325",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20325&view=",
+    "name": "Chemical Reaction Engineering II",
+    "course_type": "Theory",
+    "instructor": "I - Ganesh Ariyur ViswanathanI - Sai Nikhil  Subraveti",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 121Wed-6A-09:30:00-10:55:00-Room No. 121"
+  },
+  {
+    "serial_no": "21",
+    "type": "timetable",
+    "code": "CL 331",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20331&view=",
+    "name": "Chemical Process Design II",
+    "course_type": "Theory",
+    "instructor": "I - Jayesh Ramesh BellareI - Ravindra D GudiI - Sanjay Mahajani",
+    "slot": "2  Mon-2A-10:35:00-11:30:00-Room No. 112Thu-2C-10:35:00-11:30:00-Room No. 112Tue-2B-10:35:00-11:30:00-Room No. 112"
+  },
+  {
+    "serial_no": "22",
+    "type": "timetable",
+    "code": "CL 335",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20335&view=",
+    "name": "Chemical Engineering Lab. III",
+    "course_type": "Lab",
+    "instructor": "A - Mukta TripathyA - Pramod Prabhakar WangikarA - Ranjith Ravi Kumar ChiplunkarI - Arindam Sarkar",
+    "slot": "L  Mon-L1-14:00:00-16:55:00-Thu-L3-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "23",
+    "type": "timetable",
+    "code": "CL3616",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL3616&view=",
+    "name": "Selected Topics in Transport & Reaction Process",
+    "course_type": "Theory",
+    "instructor": "I - Madhu VinjamurI - Rahul NabarI - Sanjay Mahajani",
+    "slot": "6  Fri-6B-09:30:00-10:55:00-Room No. 234Wed-6A-09:30:00-10:55:00-Room No. 234"
+  },
+  {
+    "serial_no": "24",
+    "type": "timetable",
+    "code": "CL 425",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20425&view=",
+    "name": "Stochastic Methods in Engineering Planning and Design",
+    "course_type": "Theory",
+    "instructor": "I - Sandip Salil Roy",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "25",
+    "type": "timetable",
+    "code": "CL 445",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20445&view=",
+    "name": "Supervised learning II",
+    "course_type": "Other Project",
+    "instructor": "I - Mani BhushanI - Venkata Ramana Gundabala",
+    "slot": ""
+  },
+  {
+    "serial_no": "26",
+    "type": "tutorial",
+    "code": "CL 452",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20452&view=",
+    "name": "Process Design Project",
+    "course_type": "Lab",
+    "instructor": "I - Hemant Jayantkumar NanavatiI - P SuntharI - Sanjay Mahajani",
+    "slot": "12Mon-12A-17:05:00-18:00:00-Thu-12C-17:05:00-18:00:00-Tue-12B-17:05:00-18:00:00-"
+  },
+  {
+    "serial_no": "27",
+    "type": "timetable",
+    "code": "CL 452",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20452&view=",
+    "name": "Process Design Project",
+    "course_type": "Lab",
+    "instructor": "I - Hemant Jayantkumar NanavatiI - P SuntharI - Sanjay Mahajani",
+    "slot": "L  Fri-L4-14:00:00-16:55:00-Room No. 234Tue-L2-14:00:00-16:55:00-Room No. 234"
+  },
+  {
+    "serial_no": "28",
+    "type": "timetable",
+    "code": "CL 469",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20469&view=",
+    "name": "Lattice Boltzmann Method for Fluid Flows",
+    "course_type": "Theory",
+    "instructor": "I - Amol Subhedar",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "29",
+    "type": "timetable",
+    "code": "CL 494",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20494&view=",
+    "name": "B.Tech. Project II",
+    "course_type": "Other Project",
+    "instructor": "I - Amol SubhedarI - Hemant Jayantkumar NanavatiI - Jason Ryan PicardoI - Supreet Saini",
+    "slot": ""
+  },
+  {
+    "serial_no": "30",
+    "type": "timetable",
+    "code": "CL 594",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20594&view=",
+    "name": "Dual Degree Project II",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Jhumpa Adhikari",
+    "slot": ""
+  },
+  {
+    "serial_no": "31",
+    "type": "timetable",
+    "code": "CL6001",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL6001&view=",
+    "name": "Management of Chemical Projects",
+    "course_type": "Theory",
+    "instructor": "I - Madhu Vinjamur",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Room No. 234Thu-8B-14:00:00-15:25:00-Room No. 234"
+  },
+  {
+    "serial_no": "32",
+    "type": "timetable",
+    "code": "CL6002",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL6002&view=",
+    "name": "Dynamics of Excitable Cell Systems",
+    "course_type": "Theory",
+    "instructor": "I - Rochish Madhukar Rao Thaokar",
+    "slot": "4  Thu-4B-08:00:00-09:25:00-Room No. 112Tue-4A-08:00:00-09:25:00-Room No. 112"
+  },
+  {
+    "serial_no": "33",
+    "type": "timetable",
+    "code": "CL6004",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL6004&view=",
+    "name": "Chemical Engineering Principles of Living Systems",
+    "course_type": "Theory",
+    "instructor": "I - Sayantan Dutta",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Tue-11A-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "34",
+    "type": "timetable",
+    "code": "CL6006",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL6006&view=",
+    "name": "First-Principles Materials Design: Algorithms and Programming",
+    "course_type": "Theory",
+    "instructor": "I - Sudarshan Vijay",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Room No. 121Thu-8B-14:00:00-15:25:00-Room No. 121"
+  },
+  {
+    "serial_no": "35",
+    "type": "timetable",
+    "code": "CL 603",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20603&view=",
+    "name": "Optimization",
+    "course_type": "Theory",
+    "instructor": "I - Sujit Suresh Jogwar",
+    "slot": "8  Mon-8A-14:00:00-15:25:00-Thu-8B-14:00:00-15:25:00-"
+  },
+  {
+    "serial_no": "36",
+    "type": "timetable",
+    "code": "CL 610",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20610&view=",
+    "name": "Experimental Methods",
+    "course_type": "Lab",
+    "instructor": "I - Ateeque Ahmad Abdul Gaffar MalaniI - Chandra VenkataramanI - Jyoti Ravishanker Seth",
+    "slot": "L  Mon-L1-14:00:00-16:55:00-Tue-L2-14:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "37",
+    "type": "timetable",
+    "code": "CL 625",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20625&view=",
+    "name": "Process Modelling and Identification",
+    "course_type": "Theory",
+    "instructor": "I - Sharad Bhartiya",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 119Thu-9B-15:30:00-16:55:00-Room No. 119"
+  },
+  {
+    "serial_no": "38",
+    "type": "timetable",
+    "code": "CL 657",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20657&view=",
+    "name": "Computational Flow Modelling",
+    "course_type": "Theory",
+    "instructor": "I - P Sunthar",
+    "slot": "10 Fri-10B-14:00:00-15:25:00-Room No. 119Tue-10A-14:00:00-15:25:00-Room No. 119"
+  },
+  {
+    "serial_no": "39",
+    "type": "timetable",
+    "code": "CL 671",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20671&view=",
+    "name": "Multiscale Simulations",
+    "course_type": "Theory",
+    "instructor": "I - Swati Bhattacharya",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 121Thu-9B-15:30:00-16:55:00-Room No. 121"
+  },
+  {
+    "serial_no": "40",
+    "type": "timetable",
+    "code": "CL 672",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20672&view=",
+    "name": "Applied Multivariate Statistics in Chemical Engineering",
+    "course_type": "Theory",
+    "instructor": "I - Mani Bhushan",
+    "slot": "11 Fri-11B-15:30:00-16:55:00-Room No. 112Tue-11A-15:30:00-16:55:00-Room No. 112"
+  },
+  {
+    "serial_no": "41",
+    "type": "timetable",
+    "code": "CL 678",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20678&view=",
+    "name": "Techno-Commerical Aspects of Fine Chemicals",
+    "course_type": "Theory",
+    "instructor": "I - Rahul Nabar",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Thu-9B-15:30:00-16:55:00-"
+  },
+  {
+    "serial_no": "42",
+    "type": "timetable",
+    "code": "CL 686",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20686&view=",
+    "name": "Advanced Process Control",
+    "course_type": "Theory",
+    "instructor": "I - Sachin Chandrasekhar Patwardhan",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Room No. 112Thu-12C-17:05:00-18:00:00-Room No. 112Tue-12B-17:05:00-18:00:00-Room No. 112"
+  },
+  {
+    "serial_no": "43",
+    "type": "timetable",
+    "code": "CL 694",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20694&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Abhijit MajumderI - Ratul Dasgupta",
+    "slot": ""
+  },
+  {
+    "serial_no": "44",
+    "type": "timetable",
+    "code": "CL 704",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20704&view=",
+    "name": "Lecture Series",
+    "course_type": "Non-credit",
+    "instructor": "I - Sayantan DuttaI - Sonali DasI - Sudarshan Vijay",
+    "slot": "X  Wed-X1-14:00:00-14:55:00-Wed-X2-15:00:00-15:55:00-Wed-X3-16:00:00-16:55:00-"
+  },
+  {
+    "serial_no": "45",
+    "type": "timetable",
+    "code": "CL 717",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20717&view=",
+    "name": "Evolutionary Dynamics",
+    "course_type": "Theory",
+    "instructor": "I - Supreet Saini",
+    "slot": "7  Fri-7B-11:05:00-12:30:00-Wed-7A-11:05:00-12:30:00-"
+  },
+  {
+    "serial_no": "46",
+    "type": "timetable",
+    "code": "CL 722",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20722&view=",
+    "name": "Introduction to Interfacial Waves",
+    "course_type": "Theory",
+    "instructor": "I - Ratul Dasgupta",
+    "slot": "1  Mon-1A-09:30:00-10:25:00-Room No. 234Thu-1C-09:30:00-10:25:00-Room No. 234Tue-1B-09:30:00-10:25:00-Room No. 234"
+  },
+  {
+    "serial_no": "47",
+    "type": "timetable",
+    "code": "CL 797",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20797&view=",
+    "name": "I Stage Project",
+    "course_type": "Project Stage 1",
+    "instructor": "I - Abhijit MajumderI - Ratul Dasgupta",
+    "slot": ""
+  },
+  {
+    "serial_no": "48",
+    "type": "timetable",
+    "code": "CL 798",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20798&view=",
+    "name": "II Stage Project",
+    "course_type": "Project Stage 2",
+    "instructor": "I - Abhijit MajumderI - Ratul Dasgupta",
+    "slot": ""
+  },
+  {
+    "serial_no": "49",
+    "type": "timetable",
+    "code": "CL 899",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CL%20899&view=",
+    "name": "Communication Skills",
+    "course_type": "Non-credit",
+    "instructor": "I - Jason Ryan Picardo",
+    "slot": "9  Mon-9A-15:30:00-16:55:00-Room No. 112Thu-9B-15:30:00-16:55:00-Room No. 112"
+  },
+  {
+    "serial_no": "50",
+    "type": "timetable",
+    "code": "CLS802",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=CLS802&view=",
+    "name": "Seminar",
+    "course_type": "Seminar",
+    "instructor": "I - Sonali DasI - Sujit Suresh JogwarI - Venkata Ramana Gundabala",
+    "slot": ""
+  }
+]

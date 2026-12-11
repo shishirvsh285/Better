@@ -1,0 +1,22 @@
+[
+  {
+    "serial_no": "1",
+    "type": "timetable",
+    "code": "DE 109",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DE%20109&view=",
+    "name": "Introduction to Design",
+    "course_type": "Theory",
+    "instructor": "I - Rajib  KalitaI - Udaya Kumar  Dharmalingam",
+    "slot": "5  Fri-5B-08:00:00-09:25:00-Class Room : LH 302Wed-5A-08:00:00-09:25:00-Class Room : LH 302"
+  },
+  {
+    "serial_no": "2",
+    "type": "timetable",
+    "code": "DE 109",
+    "link": "https://asc.iitb.ac.in/CourseRegistration/Common/crsedetail.jsp?ccd=DE%20109&view=",
+    "name": "Introduction to Design",
+    "course_type": "Theory",
+    "instructor": "I - Rajib  KalitaI - Udaya Kumar  Dharmalingam",
+    "slot": "12 Mon-12A-17:05:00-18:00:00-Class Room : LH 302Thu-12C-17:05:00-18:00:00-Class Room : LH 302Tue-12B-17:05:00-18:00:00-Class Room : LH 302"
+  }
+]
