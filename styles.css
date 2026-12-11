@@ -72,3 +72,8 @@ tbody tr:hover{background:#fbfbff}
   .table-foot{padding-bottom:5px}
 }
 @media(max-width:390px){.slot-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.results-head{align-items:flex-start}.results{padding:13px 10px}}
+
+.subslot-list{display:flex;flex-direction:column;gap:6px;max-height:320px;overflow:auto;padding-right:2px}
+.subslot-row{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.subslot-label{width:22px;font-size:11px;font-weight:700;color:#929bad}
+.subslot-option{padding:6px 8px;min-width:38px}

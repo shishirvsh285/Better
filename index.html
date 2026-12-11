@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7fb">
   <title>ASC Courses</title>
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./styles.css?v=5">
 </head>
 <body>
   <main class="workspace">
@@ -23,6 +23,13 @@
         <div class="section-title"><h3>Slots</h3><span class="count" id="slot-count">All slots</span></div>
         <p class="hint">Select one or more slot groups.</p>
         <div id="slot-list" class="slot-grid"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="section-title"><h3>Exact slot</h3><span class="count" id="subslot-count">Any</span></div>
+        <p class="hint">Pick specific sessions like 7A, L2 or X1. Shows courses meeting in any selected one. Picking a slot group above narrows this list.</p>
+        <div class="quick-actions"><button type="button" id="clear-subslots">Clear</button></div>
+        <div id="subslot-list" class="subslot-list"></div>
       </div>
 
       <div class="filter-section">
@@ -57,6 +64,6 @@
       <div class="table-foot"><span id="showing-count"></span><span>Data: all_courses.json</span></div>
     </section>
   </main>
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>
