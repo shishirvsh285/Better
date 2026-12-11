@@ -75,11 +75,6 @@ function renderResults() {
     ...[...state.types].map(x=>`<span class="filter-chip">${escapeHtml(x)}</span>`)
   ].join("");
 }
-function renderStats() {
-  $("total-stat").textContent=allCourses().length.toLocaleString("en-IN");
-  $("dept-stat").textContent=Object.keys(state.data).length;
-  $("slot-stat").textContent=new Set(allCourses().map(c=>slotCode(c.slot)).filter(Boolean)).size;
-}
 function render() { updateFilterCounts(); renderResults(); }
 function reset() {
   state.departments.clear(); state.slots.clear(); state.types.clear(); state.search="";
@@ -95,7 +90,7 @@ async function loadData() {
     const json=await response.json();
     if(!json || Array.isArray(json) || typeof json!=="object") throw new Error("The JSON should be an object whose keys are department names.");
     state.data=json;
-    renderFilters(); renderStats(); render();
+    renderFilters(); render();
   } catch(err) {
     $("course-rows").parentElement.hidden=true; $("empty-state").hidden=true;
     $("error-state").hidden=false; $("error-message").textContent=`${err.message}. Keep all_courses.json in the same folder as index.html and open the site through a web server (GitHub Pages works).`;

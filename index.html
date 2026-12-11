@@ -3,85 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>Course Explorer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Course Finder</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Course Explorer home"><span class="brand-mark">C</span><span>course<span class="brand-light">finder</span></span></a>
-    <div class="top-note"><span class="live-dot"></span> Course catalogue</div>
-  </header>
+  <main class="workspace">
+    <aside class="filters" aria-label="Course filters">
+      <div class="filter-heading"><h2>Filters</h2><button id="reset-btn" class="text-button" type="button">Reset all</button></div>
 
-  <main class="shell">
-    <section class="hero">
-      <div class="eyebrow">YOUR SEMESTER, IN FOCUS</div>
-      <h1>Find your next<br><span>favourite course.</span></h1>
-      <p class="hero-copy">Explore courses across departments. Filter by slots, compare schedules, and find the classes that fit.</p>
-      <div class="stats" aria-live="polite">
-        <div class="stat"><strong id="total-stat">—</strong><span>course entries</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><strong id="dept-stat">—</strong><span>departments</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><strong id="slot-stat">—</strong><span>slot groups</span></div>
+      <div class="filter-section">
+        <div class="section-title"><h3>Departments</h3><span class="count" id="dept-count">0 selected</span></div>
+        <input id="dept-search" class="small-search" type="search" placeholder="Find a department…" aria-label="Search departments">
+        <div class="quick-actions"><button type="button" id="select-depts">Select all</button><button type="button" id="clear-depts">Clear</button></div>
+        <div id="department-list" class="check-list department-list"></div>
       </div>
+
+      <div class="filter-section">
+        <div class="section-title"><h3>Slots</h3><span class="count" id="slot-count">All slots</span></div>
+        <p class="hint">Select one or more slot groups.</p>
+        <div id="slot-list" class="slot-grid"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="section-title"><h3>Course type</h3></div>
+        <div id="type-list" class="check-list"></div>
+      </div>
+    </aside>
+
+    <section class="results" aria-label="Course results">
+      <div class="results-head">
+        <div><h1>Courses</h1><p id="result-summary" class="result-summary">Loading…</p></div>
+        <label class="sort-wrap">Sort
+          <select id="sort-select">
+            <option value="department">Department</option>
+            <option value="code">Course code</option>
+            <option value="name">Course name</option>
+          </select>
+        </label>
+      </div>
+      <div class="search-row">
+        <input id="course-search" type="search" placeholder="Search courses, instructors, codes…" aria-label="Search courses">
+      </div>
+      <div class="active-filters" id="active-filters"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>COURSE</th><th>DEPARTMENT</th><th>TYPE</th><th>SLOT &amp; TIMING</th><th></th></tr></thead>
+          <tbody id="course-rows"></tbody>
+        </table>
+      </div>
+      <div id="empty-state" class="empty-state" hidden><h3>No courses found</h3><p>Try changing your filters or search.</p><button id="empty-reset" type="button" class="primary-button">Clear filters</button></div>
+      <div id="error-state" class="error-state" hidden><h3>Couldn’t load course data</h3><p id="error-message">Check that all_courses.json is in the same folder.</p><button id="retry-btn" class="primary-button" type="button">Retry</button></div>
+      <div class="table-foot"><span id="showing-count"></span><span>Data: all_courses.json</span></div>
     </section>
-
-    <section class="workspace">
-      <aside class="filters">
-        <div class="filter-heading"><div><span class="eyebrow">NARROW IT DOWN</span><h2>Filters</h2></div><button id="reset-btn" class="text-button" type="button">Reset all</button></div>
-
-        <div class="filter-section">
-          <div class="section-title"><h3>Departments</h3><span class="count" id="dept-count">0 selected</span></div>
-          <input id="dept-search" class="small-search" type="search" placeholder="Find a department…" aria-label="Search departments">
-          <div class="quick-actions"><button type="button" id="select-depts">Select all</button><button type="button" id="clear-depts">Clear</button></div>
-          <div id="department-list" class="check-list department-list"></div>
-        </div>
-
-        <div class="filter-section">
-          <div class="section-title"><h3>Slots</h3><span class="count" id="slot-count">All slots</span></div>
-          <p class="hint">Choose one or more slot groups. Courses without a slot are hidden when a slot is selected.</p>
-          <div id="slot-list" class="slot-grid"></div>
-        </div>
-
-        <div class="filter-section">
-          <div class="section-title"><h3>Course type</h3></div>
-          <div id="type-list" class="check-list"></div>
-        </div>
-      </aside>
-
-      <section class="results">
-        <div class="results-head">
-          <div><span class="eyebrow">COURSE DIRECTORY</span><h2>Available courses</h2><p id="result-summary" class="result-summary">Loading catalogue…</p></div>
-          <label class="sort-wrap">Sort by
-            <select id="sort-select">
-              <option value="department">Department</option>
-              <option value="code">Course code</option>
-              <option value="name">Course name</option>
-            </select>
-          </label>
-        </div>
-        <div class="search-row">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="course-search" type="search" placeholder="Search courses, instructors, codes…" aria-label="Search courses">
-          <kbd>↵</kbd>
-        </div>
-        <div class="active-filters" id="active-filters"></div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>COURSE</th><th>DEPARTMENT</th><th>TYPE</th><th>SLOT &amp; TIMING</th><th></th></tr></thead>
-            <tbody id="course-rows"></tbody>
-          </table>
-        </div>
-        <div id="empty-state" class="empty-state" hidden><div class="empty-icon">⌕</div><h3>No courses found</h3><p>Try changing your filters or search terms.</p><button id="empty-reset" type="button" class="primary-button">Clear filters</button></div>
-        <div id="error-state" class="error-state" hidden><h3>Couldn’t load the course data</h3><p id="error-message">Make sure <code>all_courses.json</code> is in the same folder as this page.</p><button id="retry-btn" class="primary-button" type="button">Try again</button></div>
-        <div class="table-foot"><span id="showing-count"></span><span>Course information is loaded from <code>all_courses.json</code></span></div>
-      </section>
-    </section>
-    <footer>Built for easier course discovery <span>·</span> Data stays in your browser</footer>
   </main>
   <script src="./app.js"></script>
 </body>
