@@ -1,7 +1,19 @@
 
 (async () => {
     // 1. Extract departments
-    const doc = window.frames[2].document;
+    // Find the ASC frame that holds the department list instead of assuming
+    // it is always window.frames[2]. Falls back to the top page itself.
+    const allDocs = [document];
+    for (let f = 0; f < window.frames.length; f++) {
+        try { allDocs.push(window.frames[f].document); } catch (e) { /* cross-origin frame */ }
+    }
+    const doc = allDocs.find(d =>
+        [...d.querySelectorAll('.table tr')].some(tr => tr.querySelectorAll('td').length === 3 && tr.querySelector('td a'))
+    );
+    if (!doc) {
+        console.error('Department table not found. Open the ASC "Running courses" page first.');
+        return;
+    }
     const rows = doc.querySelectorAll('.table tr');
 
     const departments = [];

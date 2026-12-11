@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7fb">
   <title>ASC Courses</title>
-  <link rel="stylesheet" href="./styles.css?v=7">
+  <link rel="stylesheet" href="./styles.css?v=8">
 </head>
 <body>
   <main class="workspace">
@@ -33,6 +33,12 @@
       </div>
 
       <div class="filter-section">
+        <div class="section-title"><h3>Entry kind</h3></div>
+        <p class="hint">ASC lists tutorials as separate rows. Untick one to hide it.</p>
+        <div id="kind-list" class="check-list"></div>
+      </div>
+
+      <div class="filter-section">
         <div class="section-title"><h3>Course type</h3></div>
         <div id="type-list" class="check-list"></div>
       </div>
@@ -52,18 +58,40 @@
       <div class="search-row">
         <input id="course-search" type="search" placeholder="Search courses, instructors, codes…" aria-label="Search courses">
       </div>
+      <p class="click-hint">Tap any course to see its details and past grading.</p>
       <div class="active-filters" id="active-filters"></div>
       <div class="table-wrap">
         <table>
           <thead><tr><th>COURSE</th><th>DEPARTMENT</th><th>TYPE</th><th>SLOT &amp; TIMING</th><th></th></tr></thead>
           <tbody id="course-rows"></tbody>
         </table>
+        <div class="more-wrap" id="more-wrap" hidden><button id="more-btn" type="button" class="primary-button">Show more</button></div>
       </div>
       <div id="empty-state" class="empty-state" hidden><h3>No courses found</h3><p>Try changing your filters or search.</p><button id="empty-reset" type="button" class="primary-button">Clear filters</button></div>
       <div id="error-state" class="error-state" hidden><h3>Couldn’t load course data</h3><p id="error-message">Check that all_courses.json is in the same folder.</p><button id="retry-btn" class="primary-button" type="button">Retry</button></div>
-      <div class="table-foot"><span id="showing-count"></span><span>Data: all_courses.json</span></div>
+      <div class="table-foot"><span id="showing-count"></span><span>Data: all_courses.json · grading from ResoBin</span></div>
     </section>
   </main>
-  <script src="./app.js?v=6"></script>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <div>
+        <div class="course-code" id="drawer-code"></div>
+        <h2 id="drawer-title"></h2>
+      </div>
+      <button id="drawer-close" class="close-btn" type="button" aria-label="Close course details">×</button>
+    </div>
+    <div class="drawer-body">
+      <section class="grading">
+        <div class="year-tabs" id="year-tabs" role="tablist" aria-label="Semester"></div>
+        <div id="grading-body"></div>
+      </section>
+      <section class="details" id="drawer-details"></section>
+    </div>
+  </aside>
+  <div id="chart-tip" class="chart-tip" hidden></div>
+
+  <script src="./app.js?v=7"></script>
 </body>
 </html>
