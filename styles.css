@@ -25,6 +25,7 @@ button,input,select{font:inherit}
 .slot-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
 .slot-option{border:1px solid var(--line);border-radius:7px;background:#fff;padding:9px 3px;text-align:center;font-size:12px;font-weight:650;color:#687286;cursor:pointer;touch-action:manipulation}
 .slot-option.active{background:var(--accent-soft);border-color:#b9b5fa;color:#514ac5}
+.slot-option[data-slot="__NO_MENTIONED_SLOT__"]{grid-column:1/-1;white-space:normal;line-height:1.3;padding:8px 10px;}
 .results{padding:19px 21px;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain}
 .results-head{align-items:center;margin-bottom:13px}
 .result-summary{color:#8992a3;font-size:12px;margin:4px 0 0}
