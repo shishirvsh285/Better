@@ -59,10 +59,11 @@ tbody tr:hover{background:#fbfbff}
 @media(max-width:760px){
   html,body{height:auto;min-height:100%;overflow:auto}
   .workspace{height:auto;min-height:100dvh;padding:9px;grid-template-columns:minmax(0,1fr);gap:9px;align-items:start}
-  .filters{max-height:43dvh;min-height:170px;padding:13px;overflow-y:auto;position:relative;-webkit-overflow-scrolling:touch}
+  .filters{max-height:none;min-height:0;padding:13px;overflow:visible;position:relative}
   .filter-heading{margin-bottom:10px}
   .filter-section{padding-top:11px;margin-top:9px}
-  .department-list{max-height:19dvh}
+  .department-list{max-height:30dvh}
+  .subslot-list{max-height:none}
   .slot-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   .results{padding:14px 12px;overflow:visible;min-height:55dvh}
   .table-wrap{overflow-x:auto;overflow-y:visible;flex:initial}
@@ -77,3 +78,4 @@ tbody tr:hover{background:#fbfbff}
 .subslot-row{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
 .subslot-label{width:22px;font-size:11px;font-weight:700;color:#929bad}
 .subslot-option{padding:6px 8px;min-width:38px}
+@media(max-width:760px){.subslot-list{max-height:none;overflow:visible}}

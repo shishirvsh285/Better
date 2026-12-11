@@ -5,19 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f7fb">
   <title>ASC Courses</title>
-  <link rel="stylesheet" href="./styles.css?v=5">
+  <link rel="stylesheet" href="./styles.css?v=7">
 </head>
 <body>
   <main class="workspace">
     <aside class="filters" aria-label="Course filters">
       <div class="filter-heading"><h2>Filters</h2><button id="reset-btn" class="text-button" type="button">Reset all</button></div>
-
-      <div class="filter-section">
-        <div class="section-title"><h3>Departments</h3><span class="count" id="dept-count">0 selected</span></div>
-        <input id="dept-search" class="small-search" type="search" placeholder="Find a department…" aria-label="Search departments">
-        <div class="quick-actions"><button type="button" id="select-depts">Select all</button><button type="button" id="clear-depts">Clear</button></div>
-        <div id="department-list" class="check-list department-list"></div>
-      </div>
 
       <div class="filter-section">
         <div class="section-title"><h3>Slots</h3><span class="count" id="slot-count">All slots</span></div>
@@ -30,6 +23,13 @@
         <p class="hint">Pick specific sessions like 7A, L2 or X1. Shows courses meeting in any selected one. Picking a slot group above narrows this list.</p>
         <div class="quick-actions"><button type="button" id="clear-subslots">Clear</button></div>
         <div id="subslot-list" class="subslot-list"></div>
+      </div>
+
+      <div class="filter-section">
+        <div class="section-title"><h3>Departments</h3><span class="count" id="dept-count">0 selected</span></div>
+        <input id="dept-search" class="small-search" type="search" placeholder="Find a department…" aria-label="Search departments">
+        <div class="quick-actions"><button type="button" id="select-depts">Select all</button><button type="button" id="clear-depts">Clear</button></div>
+        <div id="department-list" class="check-list department-list"></div>
       </div>
 
       <div class="filter-section">
@@ -64,6 +64,6 @@
       <div class="table-foot"><span id="showing-count"></span><span>Data: all_courses.json</span></div>
     </section>
   </main>
-  <script src="./app.js?v=5"></script>
+  <script src="./app.js?v=6"></script>
 </body>
 </html>
